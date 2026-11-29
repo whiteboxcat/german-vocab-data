@@ -1,7 +1,7 @@
 {
-  "data_version": 111,
-  "last_run": "2026-11-28T23:02:40+00:00",
-  "last_run_result": "paused: site is rate-limiting (6 rate-limit answers in a row); the next run continues",
+  "data_version": 112,
+  "last_run": "2026-11-29T17:10:58+00:00",
+  "last_run_result": "paused: time budget used; the next run continues",
   "target_levels": [
     "A1",
     "A2",
@@ -11,26 +11,24 @@
     "C2"
   ],
   "counts": {
-    "nouns": 30514,
-    "verbs": 4572
+    "nouns": 30559,
+    "verbs": 4582
   },
   "source": "Netzverb (https://www.verbformen.de/), CC BY-SA 4.0",
-  "changed_at": "2026-11-28T23:02:42+00:00",
+  "changed_at": "2026-11-29T17:11:00+00:00",
   "last_run_stats": {
     "results": {
-      "added": 84,
-      "parse_error": 1,
-      "unchanged": 2,
-      "excluded": 8,
-      "updated": 16,
-      "http_0": 3
+      "updated": 339,
+      "unchanged": 35,
+      "added": 55,
+      "parse_error": 1
     },
-    "requests": 131,
-    "rate_limited": 13,
-    "errors": 14,
-    "minutes": 52.1,
-    "waited_minutes": 26.0,
-    "seconds_per_request": 23.9,
+    "requests": 691,
+    "rate_limited": 85,
+    "errors": 0,
+    "minutes": 299.5,
+    "waited_minutes": 115.0,
+    "seconds_per_request": 26.0,
     "final_delay": 20.0
   },
   "counts_by_level": {
@@ -39,24 +37,24 @@
       "verbs": 314
     },
     "A2": {
-      "nouns": 761,
+      "nouns": 764,
       "verbs": 286
     },
     "B1": {
-      "nouns": 1021,
-      "verbs": 384
+      "nouns": 1022,
+      "verbs": 385
     },
     "B2": {
-      "nouns": 1234,
-      "verbs": 478
+      "nouns": 1238,
+      "verbs": 480
     },
     "C1": {
-      "nouns": 1400,
-      "verbs": 479
+      "nouns": 1405,
+      "verbs": 480
     },
     "C2": {
-      "nouns": 25055,
-      "verbs": 2631
+      "nouns": 25087,
+      "verbs": 2637
     }
   },
   "parser_version": 4
