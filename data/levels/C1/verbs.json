@@ -1665,10 +1665,10 @@
       "Dat"
     ],
     "prepositions": [
-      "bei+D",
-      "von+D"
+      "von+D",
+      "bei+D"
     ],
-    "usage_pattern_raw": "Dat., Akk., bei+D, von+D",
+    "usage_pattern_raw": "Akk., Dat., von+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "schneide ab",
@@ -1828,8 +1828,8 @@
     "rank": 3589,
     "zipf": 3.88,
     "first_seen": "2026-10-17T21:10:24+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "8d189ce5df2fb377"
+    "updated_at": "2026-12-09T01:23:16+00:00",
+    "hash": "4cc504da258dfb8a"
   },
   {
     "id": "abschotten",
@@ -26826,7 +26826,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "entkräfte",
@@ -26968,8 +26968,8 @@
     "rank": 10878,
     "zipf": 3.02,
     "first_seen": "2026-10-17T21:46:18+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "d391d9c880896684"
+    "updated_at": "2026-12-09T01:24:42+00:00",
+    "hash": "c6a93717df008be6"
   },
   {
     "id": "entlarven",
@@ -66469,12 +66469,12 @@
       "Akk"
     ],
     "prepositions": [
-      "über+A",
-      "mit+D",
       "auf+A",
-      "von+D"
+      "von+D",
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., über+A, mit+D, auf+A, von+D",
+    "usage_pattern_raw": "sich+A, Akk., auf+A, von+D, über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "verständige",
@@ -66607,8 +66607,8 @@
     "rank": 5437,
     "zipf": 3.64,
     "first_seen": "2026-10-17T21:59:43+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "0334d41c2a9af227"
+    "updated_at": "2026-12-09T01:25:05+00:00",
+    "hash": "f3455d87ca59574f"
   },
   {
     "id": "verteuern",

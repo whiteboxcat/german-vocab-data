@@ -181039,10 +181039,10 @@
     ],
     "prepositions": [
       "aus+D",
-      "nach+D",
-      "an+D"
+      "an+D",
+      "nach+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., aus+D, nach+D, an+D",
+    "usage_pattern_raw": "sich+A, Akk., aus+D, an+D, nach+D",
     "indicative": {
       "Präsens": {
         "ich": "fingere",
@@ -181168,8 +181168,8 @@
     "rank": 2855,
     "zipf": 4.02,
     "first_seen": "2026-10-13T01:52:23+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "d535e1ae964f1f37"
+    "updated_at": "2026-12-09T01:31:54+00:00",
+    "hash": "4b70e92970c4b877"
   },
   {
     "id": "fingieren",
@@ -257512,7 +257512,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "bringe nahe",
@@ -257647,8 +257647,8 @@
     "rank": 18555,
     "zipf": 2.39,
     "first_seen": "2026-10-14T00:47:48+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "74660a10975e323a"
+    "updated_at": "2026-12-09T02:48:24+00:00",
+    "hash": "24782b6f45ad20b9"
   },
   {
     "id": "naheliegen",
@@ -381744,10 +381744,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "bei+D",
-      "über+A"
+      "über+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "bei+D, über+A",
+    "usage_pattern_raw": "über+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "wache",
@@ -381880,8 +381880,8 @@
     "rank": 4409,
     "zipf": 3.77,
     "first_seen": "2026-10-13T01:56:58+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "d75043d1c513c47e"
+    "updated_at": "2026-12-09T02:33:33+00:00",
+    "hash": "a64f58c778bb15f6"
   },
   {
     "id": "wallen",
