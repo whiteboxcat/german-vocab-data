@@ -28056,10 +28056,10 @@
       "Dat"
     ],
     "prepositions": [
-      "von+D",
-      "aus+D"
+      "aus+D",
+      "von+D"
     ],
-    "usage_pattern_raw": "Dat., von+D, aus+D",
+    "usage_pattern_raw": "Dat., aus+D, von+D",
     "indicative": {
       "Präsens": {
         "ich": "entstamme",
@@ -28188,8 +28188,8 @@
     "rank": 8753,
     "zipf": 3.26,
     "first_seen": "2026-10-18T21:51:07+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "bfc74a338e071f4b"
+    "updated_at": "2026-12-09T18:43:49+00:00",
+    "hash": "cc2a61fdef62c0a0"
   },
   {
     "id": "entziehen",
@@ -46645,7 +46645,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "weise nach",
@@ -46784,8 +46784,8 @@
     "rank": 2408,
     "zipf": 4.11,
     "first_seen": "2026-10-18T21:28:03+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "0fccda56a4827f36"
+    "updated_at": "2026-12-09T18:36:56+00:00",
+    "hash": "89796c81b3e54d36"
   },
   {
     "id": "nahelegen",
@@ -68654,12 +68654,12 @@
       "Gen"
     ],
     "prepositions": [
-      "von+D",
       "auf+A",
       "wegen+G",
-      "an+A"
+      "an+A",
+      "von+D"
     ],
-    "usage_pattern_raw": "Gen., Dat., Akk., von+D, auf+A, wegen+G, an+A",
+    "usage_pattern_raw": "Akk., Dat., Gen., auf+A, wegen+G, an+A, von+D",
     "indicative": {
       "Präsens": {
         "ich": "verweise",
@@ -68811,8 +68811,8 @@
     "rank": 3088,
     "zipf": 3.98,
     "first_seen": "2026-10-18T21:28:03+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "6b48b2cb045854fd"
+    "updated_at": "2026-12-09T18:37:17+00:00",
+    "hash": "4a6fda5fb9192f7f"
   },
   {
     "id": "verwickeln",

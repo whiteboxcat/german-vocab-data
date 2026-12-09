@@ -29365,12 +29365,12 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "zu+D",
-      "über+A",
       "auf+A",
-      "von+D"
+      "von+D",
+      "zu+D",
+      "über+A"
     ],
-    "usage_pattern_raw": "zu+D, über+A, auf+A, von+D",
+    "usage_pattern_raw": "auf+A, von+D, zu+D, über+A",
     "indicative": {
       "Präsens": {
         "ich": "schweige",
@@ -29506,8 +29506,8 @@
     "rank": 1321,
     "zipf": 4.43,
     "first_seen": "2026-10-18T22:26:09+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "7fa4baeed1d3b5a6"
+    "updated_at": "2026-12-09T18:03:54+00:00",
+    "hash": "0d1bdfc337668001"
   },
   {
     "id": "schwitzen",
@@ -40296,10 +40296,10 @@
       "Dat"
     ],
     "prepositions": [
-      "bei+D",
-      "gegen+A"
+      "gegen+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "Dat., bei+D, gegen+A",
+    "usage_pattern_raw": "Dat., gegen+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "gehe vor",
@@ -40462,8 +40462,8 @@
     "rank": 1291,
     "zipf": 4.44,
     "first_seen": "2026-10-18T21:58:05+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "ebd23977a7e4e60d"
+    "updated_at": "2026-12-09T17:57:43+00:00",
+    "hash": "f01f771e5424e488"
   },
   {
     "id": "vorhaben",
@@ -44274,10 +44274,10 @@
     ],
     "prepositions": [
       "um+A",
-      "an+D",
-      "an+A"
+      "an+A",
+      "an+D"
     ],
-    "usage_pattern_raw": "Akk., um+A, an+D, an+A",
+    "usage_pattern_raw": "Akk., um+A, an+A, an+D",
     "indicative": {
       "Präsens": {
         "ich": "nehme zu",
@@ -44432,8 +44432,8 @@
     "rank": 5277,
     "zipf": 3.66,
     "first_seen": "2026-10-18T21:29:29+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2ecf112127c56f23"
+    "updated_at": "2026-12-09T17:53:18+00:00",
+    "hash": "7d69036cf7065847"
   },
   {
     "id": "zurechtkommen",
