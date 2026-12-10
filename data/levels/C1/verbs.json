@@ -27962,7 +27962,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "entwende",
@@ -28095,8 +28095,8 @@
     "rank": 14147,
     "zipf": 2.72,
     "first_seen": "2026-10-20T12:30:13+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "52a7ad610d08ae9e"
+    "updated_at": "2026-12-10T21:22:23+00:00",
+    "hash": "b0f621c3a35ebcef"
   },
   {
     "id": "entziffern",
@@ -42069,12 +42069,12 @@
     "reflexive_use": true,
     "objects": [],
     "prepositions": [
+      "auf+D",
       "vor+A",
-      "vor+D",
       "in+A",
-      "auf+D"
+      "vor+D"
     ],
-    "usage_pattern_raw": "sich+A, vor+A, vor+D, in+A, auf+D",
+    "usage_pattern_raw": "sich+A, auf+D, vor+A, in+A, vor+D",
     "indicative": {
       "Präsens": {
         "ich": "knie",
@@ -42181,8 +42181,8 @@
     "rank": 5402,
     "zipf": 3.64,
     "first_seen": "2026-10-20T19:25:19+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "c50c746314fed352"
+    "updated_at": "2026-12-10T21:26:49+00:00",
+    "hash": "0db47c66f706bd52"
   },
   {
     "id": "knoten",

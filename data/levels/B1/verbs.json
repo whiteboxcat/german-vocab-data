@@ -5448,10 +5448,10 @@
       "Akk"
     ],
     "prepositions": [
-      "bei+D",
-      "auf+A"
+      "auf+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "Akk., bei+D, auf+A",
+    "usage_pattern_raw": "Akk., auf+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "wende an",
@@ -5596,8 +5596,8 @@
     "rank": 2933,
     "zipf": 4.0,
     "first_seen": "2026-10-20T12:30:13+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "f3ba29478eaab0cc"
+    "updated_at": "2026-12-10T20:48:25+00:00",
+    "hash": "877c065fde955f7b"
   },
   {
     "id": "anzeigen",
@@ -49793,23 +49793,23 @@
       "stop",
       "halt",
       "time",
-      "arrest",
-      "ban",
       "block",
-      "block up",
-      "break",
       "cease",
-      "check",
-      "choke off",
-      "clock",
       "clog up",
       "cut off",
       "freeze",
       "hold up",
-      "kibosh",
-      "pause",
       "stanch",
-      "stay"
+      "stay",
+      "arrest",
+      "ban",
+      "block up",
+      "break",
+      "check",
+      "choke off",
+      "clock",
+      "kibosh",
+      "pause"
     ],
     "definitions_de": [
       "zum Stehen bringen oder zum Stehen gebracht werden, anhalten, bremsen",
@@ -49881,8 +49881,8 @@
     "rank": 1716,
     "zipf": 4.3,
     "first_seen": "2026-10-20T12:04:43+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "940e080c44a72fa1"
+    "updated_at": "2026-12-10T20:37:50+00:00",
+    "hash": "848dda5868779448"
   },
   {
     "id": "stos5en",

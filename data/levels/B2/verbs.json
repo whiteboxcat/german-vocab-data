@@ -61478,11 +61478,11 @@
       "Akk"
     ],
     "prepositions": [
+      "in+D",
       "vor+A",
-      "vor+D",
-      "in+D"
+      "vor+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., vor+A, vor+D, in+D",
+    "usage_pattern_raw": "sich+A, Akk., in+D, vor+A, vor+D",
     "indicative": {
       "Präsens": {
         "ich": "verberge",
@@ -61633,8 +61633,8 @@
     "rank": 3186,
     "zipf": 3.96,
     "first_seen": "2026-10-20T12:33:42+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "cb5dfd2617903614"
+    "updated_at": "2026-12-10T21:07:59+00:00",
+    "hash": "bb24862539707d32"
   },
   {
     "id": "verbleiben",
@@ -62436,7 +62436,7 @@
       "Gen"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Gen., Akk.",
+    "usage_pattern_raw": "Akk., Gen.",
     "indicative": {
       "Präsens": {
         "ich": "verdächtige",
@@ -62564,8 +62564,8 @@
     "rank": 2971,
     "zipf": 4.0,
     "first_seen": "2026-10-20T12:05:25+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "945268312727edd7"
+    "updated_at": "2026-12-10T21:01:05+00:00",
+    "hash": "cc8edc4c9b60b014"
   },
   {
     "id": "verdu3nnen",

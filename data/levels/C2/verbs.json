@@ -152421,7 +152421,7 @@
     "prepositions": [
       "für+A"
     ],
-    "usage_pattern_raw": "Dat., Akk., für+A",
+    "usage_pattern_raw": "Akk., Dat., für+A",
     "indicative": {
       "Präsens": {
         "ich": "entgelte",
@@ -152533,8 +152533,8 @@
     "rank": 19934,
     "zipf": 2.28,
     "first_seen": "2026-10-14T13:01:59+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "b66bd716a8b890dc"
+    "updated_at": "2026-12-10T18:56:27+00:00",
+    "hash": "e24a076f65388e8c"
   },
   {
     "id": "entgleisen",
@@ -178948,7 +178948,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "biete feil",
@@ -179080,8 +179080,8 @@
     "rank": 23086,
     "zipf": 2.05,
     "first_seen": "2026-10-14T12:51:43+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "0c3ca5118eb8ae83"
+    "updated_at": "2026-12-10T18:37:03+00:00",
+    "hash": "cbeac9ed53afb5bc"
   },
   {
     "id": "feilen",
@@ -191027,11 +191027,11 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "in+D",
+      "auf+A",
       "auf+D",
-      "auf+A"
+      "in+D"
     ],
-    "usage_pattern_raw": "in+D, auf+D, auf+A",
+    "usage_pattern_raw": "auf+A, auf+D, in+D",
     "indicative": {
       "Präsens": {
         "ich": "fuße",
@@ -191152,8 +191152,8 @@
     "rank": 15280,
     "zipf": 2.63,
     "first_seen": "2026-10-14T12:53:30+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "445b969a0478be68"
+    "updated_at": "2026-12-10T18:38:31+00:00",
+    "hash": "f23d87a0f6a2b88b"
   },
   {
     "id": "fa3cheln",
@@ -196071,7 +196071,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "gewährleiste",
@@ -196207,8 +196207,8 @@
     "rank": 3166,
     "zipf": 3.96,
     "first_seen": "2026-10-14T22:42:19+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "8daeaca529b24f3b"
+    "updated_at": "2026-12-10T20:07:59+00:00",
+    "hash": "78a1f7498855aca9"
   },
   {
     "id": "gieren",
@@ -215858,7 +215858,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "sich+A, Dat., Akk.",
+    "usage_pattern_raw": "sich+A, Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "häute",
@@ -215992,8 +215992,8 @@
     "rank": 12431,
     "zipf": 2.87,
     "first_seen": "2026-10-14T22:40:48+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "f3b47f12d95d2225"
+    "updated_at": "2026-12-10T20:01:28+00:00",
+    "hash": "c95a944254c55351"
   },
   {
     "id": "ho3rnen",
@@ -275071,11 +275071,11 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
       "gegen+A",
-      "wegen+G"
+      "wegen+G",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, gegen+A, wegen+G",
+    "usage_pattern_raw": "Akk., gegen+A, wegen+G, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "prozessiere",
@@ -275190,8 +275190,8 @@
     "rank": 19982,
     "zipf": 2.28,
     "first_seen": "2026-10-14T22:59:34+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "4134ac851a2cc491"
+    "updated_at": "2026-12-10T22:57:14+00:00",
+    "hash": "eab617f1c600899d"
   },
   {
     "id": "pra3mieren",
@@ -332902,10 +332902,10 @@
       "Akk"
     ],
     "prepositions": [
-      "zu+D",
-      "auf+A"
+      "auf+A",
+      "zu+D"
     ],
-    "usage_pattern_raw": "Akk., zu+D, auf+A",
+    "usage_pattern_raw": "Akk., auf+A, zu+D",
     "indicative": {
       "Präsens": {
         "ich": "schule um",
@@ -333033,8 +333033,8 @@
     "rank": 21535,
     "zipf": 2.17,
     "first_seen": "2026-10-14T22:33:01+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "c9f3b7394a1cdc24"
+    "updated_at": "2026-12-10T19:23:27+00:00",
+    "hash": "cc31a47074f2c55d"
   },
   {
     "id": "umsorgen",
@@ -349930,7 +349930,7 @@
     "prepositions": [
       "mit+D"
     ],
-    "usage_pattern_raw": "Dat., Akk., mit+D",
+    "usage_pattern_raw": "Akk., Dat., mit+D",
     "indicative": {
       "Präsens": {
         "ich": "vergelte",
@@ -350067,8 +350067,8 @@
     "rank": 14458,
     "zipf": 2.7,
     "first_seen": "2026-10-14T13:01:59+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "774832b65207e328"
+    "updated_at": "2026-12-10T18:56:48+00:00",
+    "hash": "5315236f773ee2b3"
   },
   {
     "id": "vergenauern",
