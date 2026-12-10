@@ -35536,12 +35536,12 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+D",
       "in+D",
+      "auf+D",
       "an+D",
       "bei+D"
     ],
-    "usage_pattern_raw": "Akk., auf+D, in+D, an+D, bei+D",
+    "usage_pattern_raw": "Akk., in+D, auf+D, an+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "lange an",
@@ -35672,8 +35672,8 @@
     "rank": 27512,
     "zipf": 1.68,
     "first_seen": "2026-10-19T21:23:03+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "782047b90652f13b"
+    "updated_at": "2026-12-10T07:03:29+00:00",
+    "hash": "dafba3a875c42c79"
   },
   {
     "id": "anlaufen",
@@ -75464,7 +75464,7 @@
     "prepositions": [
       "auf+A"
     ],
-    "usage_pattern_raw": "Dat., Akk., auf+A",
+    "usage_pattern_raw": "Akk., Dat., auf+A",
     "indicative": {
       "Präsens": {
         "ich": "begrenze",
@@ -75608,8 +75608,8 @@
     "rank": 5293,
     "zipf": 3.65,
     "first_seen": "2026-10-14T12:11:41+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "c7b5cdcd8ec85370"
+    "updated_at": "2026-12-10T06:37:00+00:00",
+    "hash": "9f5a4c097807c054"
   },
   {
     "id": "begru3nen",
@@ -82592,10 +82592,10 @@
       "Akk"
     ],
     "prepositions": [
-      "wegen+D",
-      "für+A"
+      "für+A",
+      "wegen+D"
     ],
-    "usage_pattern_raw": "Akk., wegen+D, für+A",
+    "usage_pattern_raw": "Akk., für+A, wegen+D",
     "indicative": {
       "Präsens": {
         "ich": "belange",
@@ -82722,8 +82722,8 @@
     "rank": 6723,
     "zipf": 3.49,
     "first_seen": "2026-10-14T12:17:44+00:00",
-    "updated_at": "2026-11-30T18:57:59+00:00",
-    "hash": "38227cdf15e6c5aa"
+    "updated_at": "2026-12-10T07:03:49+00:00",
+    "hash": "cb33fe1cb59d8a6d"
   },
   {
     "id": "belassen",
@@ -198921,10 +198921,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "an+D",
-      "an+A"
+      "an+A",
+      "an+D"
     ],
-    "usage_pattern_raw": "an+D, an+A",
+    "usage_pattern_raw": "an+A, an+D",
     "indicative": {
       "Präsens": {
         "ich": "grenze",
@@ -199063,8 +199063,8 @@
     "rank": 455,
     "zipf": 4.86,
     "first_seen": "2026-10-14T12:11:41+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "c674aa4d68943d23"
+    "updated_at": "2026-12-10T06:37:21+00:00",
+    "hash": "66d607c2209aa9f2"
   },
   {
     "id": "grundieren",

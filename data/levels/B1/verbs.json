@@ -26450,7 +26450,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "errichte",
@@ -26598,8 +26598,8 @@
     "rank": 2653,
     "zipf": 4.06,
     "first_seen": "2026-10-19T23:44:14+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "043faccf1f883e34"
+    "updated_at": "2026-12-10T09:41:28+00:00",
+    "hash": "7e9ec3167d6e3c5e"
   },
   {
     "id": "erschies5en",
@@ -28755,15 +28755,15 @@
       "Akk"
     ],
     "prepositions": [
-      "zu+D",
-      "unter+A",
       "in+D",
+      "an+A",
+      "zu+D",
       "an+D",
-      "bei+D",
       "nach+D",
-      "an+A"
+      "unter+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., zu+D, unter+A, in+D, an+D, bei+D, nach+D, an+A",
+    "usage_pattern_raw": "sich+A, Akk., in+D, an+A, zu+D, an+D, nach+D, unter+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "fasse",
@@ -28930,8 +28930,8 @@
     "rank": 1336,
     "zipf": 4.42,
     "first_seen": "2026-10-19T12:18:59+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "0aeb56c6b99266ae"
+    "updated_at": "2026-12-10T05:53:15+00:00",
+    "hash": "7b8fd5d30c0ce212"
   },
   {
     "id": "festhalten",
@@ -34579,12 +34579,12 @@
       "Akk"
     ],
     "prepositions": [
+      "gegen+A",
       "auf+A",
       "in+D",
-      "gegen+A",
       "an+A"
     ],
-    "usage_pattern_raw": "Akk., auf+A, in+D, gegen+A, an+A",
+    "usage_pattern_raw": "Akk., gegen+A, auf+A, in+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "hämmere",
@@ -34730,8 +34730,8 @@
     "rank": 9537,
     "zipf": 3.17,
     "first_seen": "2026-10-19T13:18:27+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "67bc1fa970b2303c"
+    "updated_at": "2026-12-10T05:54:49+00:00",
+    "hash": "c4acb42fe551cfc3"
   },
   {
     "id": "illustrieren",
@@ -44474,17 +44474,17 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+D",
-      "zu+D",
-      "auf+A",
-      "mit+D",
-      "über+A",
       "gegen+A",
+      "auf+A",
+      "auf+D",
       "an+A",
+      "für+A",
+      "zu+D",
       "nach+D",
-      "für+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., auf+D, zu+D, auf+A, mit+D, über+A, gegen+A, an+A, nach+D, für+A",
+    "usage_pattern_raw": "sich+A, Akk., gegen+A, auf+A, auf+D, an+A, für+A, zu+D, nach+D, über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "richte",
@@ -44643,8 +44643,8 @@
     "rank": 1404,
     "zipf": 4.4,
     "first_seen": "2026-10-19T23:44:14+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "25e31139305206e2"
+    "updated_at": "2026-12-10T09:41:07+00:00",
+    "hash": "b9374aed6fe64276"
   },
   {
     "id": "ru3cken",
@@ -48623,7 +48623,7 @@
     "prepositions": [
       "für+A"
     ],
-    "usage_pattern_raw": "Dat., Akk., für+A",
+    "usage_pattern_raw": "Akk., Dat., für+A",
     "indicative": {
       "Präsens": {
         "ich": "spende",
@@ -48762,8 +48762,8 @@
     "rank": 1352,
     "zipf": 4.42,
     "first_seen": "2026-10-19T12:35:08+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "58883e4026add10f"
+    "updated_at": "2026-12-10T05:53:36+00:00",
+    "hash": "0fae05221e25b069"
   },
   {
     "id": "spu3ren",

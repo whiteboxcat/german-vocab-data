@@ -5487,13 +5487,13 @@
       "Dat"
     ],
     "prepositions": [
-      "von+D",
       "auf+A",
+      "von+D",
       "an+D",
-      "bei+D",
-      "nach+D"
+      "nach+D",
+      "bei+D"
     ],
-    "usage_pattern_raw": "sich+A, Dat., Akk., von+D, auf+A, an+D, bei+D, nach+D",
+    "usage_pattern_raw": "sich+A, Akk., Dat., auf+A, von+D, an+D, nach+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "richte aus",
@@ -5651,8 +5651,8 @@
     "rank": 3722,
     "zipf": 3.86,
     "first_seen": "2026-10-19T23:44:14+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "b5177048b8db9365"
+    "updated_at": "2026-12-10T09:31:07+00:00",
+    "hash": "d83bc7c35d80d513"
   },
   {
     "id": "ausruhen",
@@ -26470,11 +26470,11 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
       "in+D",
+      "mit+D",
       "bei+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, in+D, bei+D",
+    "usage_pattern_raw": "Akk., in+D, mit+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "spiele mit",
@@ -26607,8 +26607,8 @@
     "rank": 4099,
     "zipf": 3.81,
     "first_seen": "2026-10-19T12:56:00+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "5d9ec1018ae62348"
+    "updated_at": "2026-12-10T05:51:58+00:00",
+    "hash": "5c713c11af6b4048"
   },
   {
     "id": "moderieren",
@@ -35010,10 +35010,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, über+A",
+    "usage_pattern_raw": "sich+A, Akk., über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "unterhalte",
@@ -35154,8 +35154,8 @@
     "rank": 1382,
     "zipf": 4.41,
     "first_seen": "2026-10-19T13:45:25+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "a72e7e9ad5bc9cf7"
+    "updated_at": "2026-12-10T05:52:20+00:00",
+    "hash": "bafd1c5eb9b7a720"
   },
   {
     "id": "unternehmen",
@@ -36114,7 +36114,8 @@
       "undertake",
       "use time",
       "vacation",
-      "waste"
+      "waste",
+      "steal away"
     ],
     "definitions_de": [
       "heimlich, diebisch wegschaffen, für sich zusammentragen, fortbringen, entwenden, beiseitelegen, verstecken",
@@ -36188,8 +36189,8 @@
     "rank": 1355,
     "zipf": 4.42,
     "first_seen": "2026-10-19T12:36:55+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "55fac53541be7736"
+    "updated_at": "2026-12-10T05:51:42+00:00",
+    "hash": "c09e8a56549484a8"
   },
   {
     "id": "vereinbaren",

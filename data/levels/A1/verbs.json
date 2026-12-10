@@ -4545,11 +4545,11 @@
       "Akk"
     ],
     "prepositions": [
+      "für+A",
       "unter+D",
-      "mit+D",
-      "für+A"
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., unter+D, mit+D, für+A",
+    "usage_pattern_raw": "Akk., für+A, unter+D, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "räume auf",
@@ -4693,8 +4693,8 @@
     "rank": 4489,
     "zipf": 3.75,
     "first_seen": "2026-10-19T23:44:35+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "37eba851b762999d"
+    "updated_at": "2026-12-10T09:16:44+00:00",
+    "hash": "b6545d29b6fb8a9e"
   },
   {
     "id": "aufschreiben",
@@ -46129,7 +46129,7 @@
     "prepositions": [
       "vor+D"
     ],
-    "usage_pattern_raw": "Dat., Akk., vor+D",
+    "usage_pattern_raw": "Akk., Dat., vor+D",
     "indicative": {
       "Präsens": {
         "ich": "spiele vor",
@@ -46269,8 +46269,8 @@
     "rank": 11733,
     "zipf": 2.94,
     "first_seen": "2026-10-19T12:56:00+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "6d49c1ab304f2623"
+    "updated_at": "2026-12-10T05:49:53+00:00",
+    "hash": "e5446f591ca23540"
   },
   {
     "id": "vorstellen",

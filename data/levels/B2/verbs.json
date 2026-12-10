@@ -24760,7 +24760,7 @@
     "prepositions": [
       "in+A"
     ],
-    "usage_pattern_raw": "Dat., Akk., in+A",
+    "usage_pattern_raw": "Akk., Dat., in+A",
     "indicative": {
       "Präsens": {
         "ich": "räume ein",
@@ -24908,8 +24908,8 @@
     "rank": 7154,
     "zipf": 3.45,
     "first_seen": "2026-10-19T23:44:35+00:00",
-    "updated_at": "2026-12-05T03:33:57+00:00",
-    "hash": "7f4bb81218ba7abf"
+    "updated_at": "2026-12-10T09:57:59+00:00",
+    "hash": "9a6a14b817075833"
   },
   {
     "id": "einschra3nken",
@@ -29148,7 +29148,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "erfasse",
@@ -29315,8 +29315,8 @@
     "rank": 3038,
     "zipf": 3.98,
     "first_seen": "2026-10-19T12:18:59+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "e1f7acd92c994fe8"
+    "updated_at": "2026-12-10T05:55:43+00:00",
+    "hash": "89af2c571e6d712a"
   },
   {
     "id": "erfolgen",
@@ -30326,15 +30326,15 @@
       "Akk"
     ],
     "prepositions": [
-      "zu+D",
-      "von+D",
-      "in+A",
+      "gegen+A",
       "in+D",
+      "von+D",
+      "zu+D",
+      "in+A",
       "über+A",
-      "über+D",
-      "gegen+A"
+      "über+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., zu+D, von+D, in+A, in+D, über+A, über+D, gegen+A",
+    "usage_pattern_raw": "sich+A, Akk., gegen+A, in+D, von+D, zu+D, in+A, über+A, über+D",
     "indicative": {
       "Präsens": {
         "ich": "erhebe",
@@ -30487,8 +30487,8 @@
     "rank": 2147,
     "zipf": 4.17,
     "first_seen": "2026-10-19T13:11:49+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "1964847312b8aa18"
+    "updated_at": "2026-12-10T05:58:57+00:00",
+    "hash": "1976dfc5505301ed"
   },
   {
     "id": "erhoffen",
@@ -30666,12 +30666,12 @@
       "Akk"
     ],
     "prepositions": [
-      "wegen+D",
-      "in+D",
+      "gegen+A",
       "wegen+G",
-      "gegen+A"
+      "in+D",
+      "wegen+D"
     ],
-    "usage_pattern_raw": "Akk., wegen+D, in+D, wegen+G, gegen+A",
+    "usage_pattern_raw": "Akk., gegen+A, wegen+G, in+D, wegen+D",
     "indicative": {
       "Präsens": {
         "ich": "ermitt(e)le",
@@ -30814,8 +30814,8 @@
     "rank": 2067,
     "zipf": 4.19,
     "first_seen": "2026-10-19T12:18:37+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "95e8f447eb3dd824"
+    "updated_at": "2026-12-10T05:55:28+00:00",
+    "hash": "a647d36cd568d4ab"
   },
   {
     "id": "ermutigen",
@@ -38457,10 +38457,10 @@
       "Dat"
     ],
     "prepositions": [
-      "mit+D",
-      "hinter+D"
+      "hinter+D",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Dat., mit+D, hinter+D",
+    "usage_pattern_raw": "Dat., hinter+D, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "hinke hinterher",
@@ -38570,8 +38570,8 @@
     "rank": 22952,
     "zipf": 2.06,
     "first_seen": "2026-10-19T12:52:05+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "9dbc864f24922813"
+    "updated_at": "2026-12-10T05:57:16+00:00",
+    "hash": "88eb7914b0a16f99"
   },
   {
     "id": "hocharbeiten",
@@ -48554,10 +48554,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "mit+D, über+A",
+    "usage_pattern_raw": "über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "plaudere",
@@ -48717,8 +48717,8 @@
     "rank": 7525,
     "zipf": 3.42,
     "first_seen": "2026-10-19T12:45:23+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "020683e5cdb82adf"
+    "updated_at": "2026-12-10T05:57:09+00:00",
+    "hash": "def73b5990a85c32"
   },
   {
     "id": "preisen",
@@ -49069,10 +49069,10 @@
       "Akk"
     ],
     "prepositions": [
-      "in+A",
-      "auf+A"
+      "auf+A",
+      "in+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., in+A, auf+A",
+    "usage_pattern_raw": "sich+A, Akk., auf+A, in+A",
     "indicative": {
       "Präsens": {
         "ich": "präge",
@@ -49226,8 +49226,8 @@
     "rank": 4701,
     "zipf": 3.73,
     "first_seen": "2026-10-19T13:16:23+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "06aba394b4f7227e"
+    "updated_at": "2026-12-10T05:59:09+00:00",
+    "hash": "f00d2f6715129544"
   },
   {
     "id": "pru3geln",
