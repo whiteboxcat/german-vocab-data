@@ -32429,12 +32429,12 @@
       "Akk"
     ],
     "prepositions": [
-      "an+D",
-      "bei+D",
       "von+D",
-      "durch+A"
+      "an+D",
+      "durch+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "Akk., an+D, bei+D, von+D, durch+A",
+    "usage_pattern_raw": "Akk., von+D, an+D, durch+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "profitiere",
@@ -32568,8 +32568,8 @@
     "rank": 1621,
     "zipf": 4.33,
     "first_seen": "2026-10-20T23:20:56+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2457ce476fcbd344"
+    "updated_at": "2026-12-11T08:11:21+00:00",
+    "hash": "196b12c2cffb7820"
   },
   {
     "id": "pra3sentieren",
@@ -51658,11 +51658,11 @@
       "Akk"
     ],
     "prepositions": [
+      "in+D",
       "an+D",
-      "in+A",
-      "in+D"
+      "in+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., an+D, in+A, in+D",
+    "usage_pattern_raw": "sich+A, Akk., in+D, an+D, in+A",
     "indicative": {
       "Präsens": {
         "ich": "übe",
@@ -51800,8 +51800,8 @@
     "rank": 1596,
     "zipf": 4.34,
     "first_seen": "2026-10-20T22:53:10+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "a0e6557b6ae467eb"
+    "updated_at": "2026-12-11T08:01:26+00:00",
+    "hash": "8e3dba5d20c91aae"
   },
   {
     "id": "u3berlegen",

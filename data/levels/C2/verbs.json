@@ -9005,7 +9005,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Dat., Akk.",
+    "usage_pattern_raw": "Akk., Dat.",
     "indicative": {
       "Präsens": {
         "ich": "hand(e)le ab",
@@ -9137,8 +9137,8 @@
     "rank": 18457,
     "zipf": 2.39,
     "first_seen": "2026-10-14T23:32:54+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "c9c64def22483f92"
+    "updated_at": "2026-12-11T10:27:32+00:00",
+    "hash": "0afc652e31700ae1"
   },
   {
     "id": "abhandenkommen",
@@ -65479,11 +65479,11 @@
       "Akk"
     ],
     "prepositions": [
-      "in+D",
       "auf+A",
-      "auf+D"
+      "auf+D",
+      "in+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., in+D, auf+A, auf+D",
+    "usage_pattern_raw": "sich+A, Akk., auf+A, auf+D, in+D",
     "indicative": {
       "Präsens": {
         "ich": "wirke aus",
@@ -65618,8 +65618,8 @@
     "rank": 4491,
     "zipf": 3.75,
     "first_seen": "2026-10-14T23:24:50+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "5ed3619f44401c4f"
+    "updated_at": "2026-12-11T09:43:29+00:00",
+    "hash": "283be18bc5d74879"
   },
   {
     "id": "auswischen",
@@ -143472,7 +143472,7 @@
     "prepositions": [
       "bei+D"
     ],
-    "usage_pattern_raw": "Dat., Akk., bei+D",
+    "usage_pattern_raw": "Akk., Dat., bei+D",
     "indicative": {
       "Präsens": {
         "ich": "reiche ein",
@@ -143617,8 +143617,8 @@
     "rank": 5125,
     "zipf": 3.67,
     "first_seen": "2026-10-14T23:37:49+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "a35b1c581be0dcef"
+    "updated_at": "2026-12-11T11:07:25+00:00",
+    "hash": "40e15771abd49f10"
   },
   {
     "id": "einreisen",
@@ -213528,10 +213528,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "bei+D",
-      "auf+A"
+      "auf+A",
+      "bei+D"
     ],
-    "usage_pattern_raw": "bei+D, auf+A",
+    "usage_pattern_raw": "auf+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "wirke hin",
@@ -213634,8 +213634,8 @@
     "rank": 17286,
     "zipf": 2.48,
     "first_seen": "2026-10-14T23:24:50+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "d490caf2d4950c4c"
+    "updated_at": "2026-12-11T09:47:34+00:00",
+    "hash": "fb37185c6bfd72d8"
   },
   {
     "id": "hinu3berbefo3rdern",
@@ -326470,16 +326470,16 @@
       "Akk"
     ],
     "prepositions": [
-      "neben+A",
-      "mit+D",
-      "vor+A",
       "aus+D",
-      "zu+D",
-      "in+A",
       "auf+A",
-      "an+A"
+      "neben+A",
+      "an+A",
+      "zu+D",
+      "vor+A",
+      "in+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., neben+A, mit+D, vor+A, aus+D, zu+D, in+A, auf+A, an+A",
+    "usage_pattern_raw": "Akk., aus+D, auf+A, neben+A, an+A, zu+D, vor+A, in+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "trete",
@@ -326609,8 +326609,8 @@
     "rank": 719,
     "zipf": 4.7,
     "first_seen": "2026-10-21T08:56:47+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "b4ca65ae9621f23d"
+    "updated_at": "2026-12-11T09:33:47+00:00",
+    "hash": "ca660ffbba83dfda"
   },
   {
     "id": "triefen",
@@ -351385,14 +351385,14 @@
       "Dat"
     ],
     "prepositions": [
-      "über+A",
-      "mit+D",
-      "in+D",
       "gegen+A",
       "um+A",
-      "wegen+G"
+      "wegen+G",
+      "in+D",
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Dat., Akk., über+A, mit+D, in+D, gegen+A, um+A, wegen+G",
+    "usage_pattern_raw": "Akk., Dat., gegen+A, um+A, wegen+G, in+D, über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "verhand(e)le",
@@ -351539,8 +351539,8 @@
     "rank": 2925,
     "zipf": 4.01,
     "first_seen": "2026-10-14T23:32:54+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "4848a0dd2a8c296d"
+    "updated_at": "2026-12-11T10:28:36+00:00",
+    "hash": "c316774db32364de"
   },
   {
     "id": "verharmlosen",
@@ -354328,13 +354328,13 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "in+A",
-      "bei+D",
       "in+D",
-      "auf+D"
+      "auf+D",
+      "in+A",
+      "mit+D",
+      "bei+D"
     ],
-    "usage_pattern_raw": "sich, Akk., mit+D, in+A, bei+D, in+D, auf+D",
+    "usage_pattern_raw": "sich, Akk., in+D, auf+D, in+A, mit+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "verkehre",
@@ -354464,8 +354464,8 @@
     "rank": 6512,
     "zipf": 3.52,
     "first_seen": "2026-10-21T09:06:38+00:00",
-    "updated_at": "2026-11-28T04:31:22+00:00",
-    "hash": "64548176386ddcdf"
+    "updated_at": "2026-12-11T09:37:59+00:00",
+    "hash": "e997ac8cd409ba4d"
   },
   {
     "id": "verkennen",

@@ -5271,15 +5271,15 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "für+A",
-      "vor+D",
-      "bei+D",
       "gegen+A",
       "um+A",
-      "wegen+G"
+      "wegen+G",
+      "für+A",
+      "mit+D",
+      "vor+D",
+      "bei+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, für+A, vor+D, bei+D, gegen+A, um+A, wegen+G",
+    "usage_pattern_raw": "sich+A, Akk., gegen+A, um+A, wegen+G, für+A, mit+D, vor+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "strenge an",
@@ -5424,8 +5424,8 @@
     "rank": 7468,
     "zipf": 3.42,
     "first_seen": "2026-10-20T23:26:29+00:00",
-    "updated_at": "2026-12-08T09:27:48+00:00",
-    "hash": "2de406faef595e14"
+    "updated_at": "2026-12-11T08:37:12+00:00",
+    "hash": "a2ba8ebe3e2034a7"
   },
   {
     "id": "anwenden",

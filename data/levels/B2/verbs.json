@@ -36641,11 +36641,11 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "an+D",
       "für+A",
+      "an+D",
       "gegenüber+D"
     ],
-    "usage_pattern_raw": "an+D, für+A, gegenüber+D",
+    "usage_pattern_raw": "für+A, an+D, gegenüber+D",
     "indicative": {
       "Präsens": {
         "ich": "hafte",
@@ -36787,8 +36787,8 @@
     "rank": 4987,
     "zipf": 3.69,
     "first_seen": "2026-10-20T23:11:14+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2d1cb094448835dd"
+    "updated_at": "2026-12-11T08:43:54+00:00",
+    "hash": "1be15cf70a4e8bce"
   },
   {
     "id": "hemmen",
@@ -37986,12 +37986,12 @@
       "Akk"
     ],
     "prepositions": [
-      "über+A",
+      "hinter+D",
       "neben+D",
-      "vor+D",
-      "hinter+D"
+      "über+A",
+      "vor+D"
     ],
-    "usage_pattern_raw": "Akk., über+A, neben+D, vor+D, hinter+D",
+    "usage_pattern_raw": "Akk., hinter+D, neben+D, über+A, vor+D",
     "indicative": {
       "Präsens": {
         "ich": "ziehe her",
@@ -38111,8 +38111,8 @@
     "rank": 13917,
     "zipf": 2.74,
     "first_seen": "2026-10-21T08:45:15+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "04e910035a9e71a9"
+    "updated_at": "2026-12-11T08:39:19+00:00",
+    "hash": "4d10d38c0a3b1f61"
   },
   {
     "id": "hinauszo3gern",
@@ -73233,11 +73233,11 @@
       "Gen"
     ],
     "prepositions": [
-      "mit+D",
+      "wegen+G",
       "für+A",
-      "wegen+G"
+      "mit+D"
     ],
-    "usage_pattern_raw": "Gen., Akk., mit+D, für+A, wegen+G",
+    "usage_pattern_raw": "Akk., Gen., wegen+G, für+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "würdige",
@@ -73381,8 +73381,8 @@
     "rank": 5036,
     "zipf": 3.69,
     "first_seen": "2026-10-20T23:30:18+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "94f3c847eeec8686"
+    "updated_at": "2026-12-11T08:53:06+00:00",
+    "hash": "a3ec7118c9f58b84"
   },
   {
     "id": "zelten",

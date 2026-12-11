@@ -6508,10 +6508,10 @@
     ],
     "prepositions": [
       "gegen+A",
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., gegen+A, mit+D, über+A",
+    "usage_pattern_raw": "sich+A, Akk., gegen+A, über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "tausche aus",
@@ -6653,8 +6653,8 @@
     "rank": 3537,
     "zipf": 3.89,
     "first_seen": "2026-10-21T12:43:23+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "090d6e583a251a62"
+    "updated_at": "2026-12-11T12:33:42+00:00",
+    "hash": "5ee1898b575fd557"
   },
   {
     "id": "austeilen",
@@ -33423,11 +33423,11 @@
       "Akk"
     ],
     "prepositions": [
+      "in+D",
       "an+D",
-      "bei+D",
-      "in+D"
+      "bei+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., an+D, bei+D, in+D",
+    "usage_pattern_raw": "sich+A, Akk., in+D, an+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "störe",
@@ -33586,8 +33586,8 @@
     "rank": 1869,
     "zipf": 4.25,
     "first_seen": "2026-10-20T23:26:50+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "059c9be0c1218684"
+    "updated_at": "2026-12-11T08:22:20+00:00",
+    "hash": "34fe28ad9bd7c25d"
   },
   {
     "id": "tauchen",
