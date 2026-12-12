@@ -21807,11 +21807,11 @@
       "Dat"
     ],
     "prepositions": [
-      "an+A",
       "an+D",
-      "von+D"
+      "von+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "Akk., Dat., an+A, an+D, von+D",
+    "usage_pattern_raw": "Akk., Dat., an+D, von+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "trete ab",
@@ -21927,8 +21927,8 @@
     "rank": 7576,
     "zipf": 3.41,
     "first_seen": "2026-10-22T09:18:28+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "c3b345b3030df8f6"
+    "updated_at": "2026-12-12T07:50:27+00:00",
+    "hash": "9e57eae0c3980a0f"
   },
   {
     "id": "abtrocknen",
@@ -143639,10 +143639,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "nach+D",
-      "in+A"
+      "in+A",
+      "nach+D"
     ],
-    "usage_pattern_raw": "nach+D, in+A",
+    "usage_pattern_raw": "in+A, nach+D",
     "indicative": {
       "Präsens": {
         "ich": "reise ein",
@@ -143763,8 +143763,8 @@
     "rank": 7811,
     "zipf": 3.38,
     "first_seen": "2026-10-15T12:38:40+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "c9bb53d94a4a174d"
+    "updated_at": "2026-12-12T10:58:01+00:00",
+    "hash": "0a26ba552a7d02b7"
   },
   {
     "id": "einsacken",

@@ -22248,14 +22248,14 @@
       "Akk"
     ],
     "prepositions": [
-      "an+D",
-      "mit+D",
       "bei+D",
-      "gegenüber+D",
+      "in+D",
+      "mit+D",
+      "an+D",
       "auf+D",
-      "in+D"
+      "gegenüber+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., an+D, mit+D, bei+D, gegenüber+D, auf+D, in+D",
+    "usage_pattern_raw": "sich+A, Akk., bei+D, in+D, mit+D, an+D, auf+D, gegenüber+D",
     "indicative": {
       "Präsens": {
         "ich": "setze durch",
@@ -22399,8 +22399,8 @@
     "rank": 1846,
     "zipf": 4.25,
     "first_seen": "2026-10-22T19:17:54+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "35d01723026146bf"
+    "updated_at": "2026-12-12T10:20:42+00:00",
+    "hash": "642ded29cac460e0"
   },
   {
     "id": "do3sen",
@@ -52467,10 +52467,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "an+A",
-      "an+D"
+      "an+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "an+A, an+D",
+    "usage_pattern_raw": "an+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "scheitere",
@@ -52613,8 +52613,8 @@
     "rank": 1800,
     "zipf": 4.27,
     "first_seen": "2026-10-22T12:10:44+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "4e9615fe636f3b3b"
+    "updated_at": "2026-12-12T10:07:38+00:00",
+    "hash": "5972489d39696eb2"
   },
   {
     "id": "scheren",

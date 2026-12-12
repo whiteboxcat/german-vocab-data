@@ -1,7 +1,7 @@
 {
   "latest": {
     "check_date": "2026-12-12",
-    "checked_at": "2026-12-12T00:50:42+00:00",
+    "checked_at": "2026-12-12T12:46:53+00:00",
     "status": "ok",
     "target_levels": [
       "A1",
@@ -22,11 +22,11 @@
     "local_verbs": 4845,
     "db_nouns": 32341,
     "db_verbs": 4845,
-    "data_version": 134,
+    "data_version": 135,
     "candidates_checked": 20025,
     "last_sync_result": "paused: time budget used; the next run continues",
-    "requests": 607,
-    "rate_limited": 103,
+    "requests": 609,
+    "rate_limited": 102,
     "problems": [],
     "actions": [],
     "saved_to_supabase": "saved"
@@ -2120,7 +2120,7 @@
     },
     {
       "check_date": "2026-12-12",
-      "checked_at": "2026-12-12T00:50:42+00:00",
+      "checked_at": "2026-12-12T12:46:53+00:00",
       "status": "ok",
       "target_levels": [
         "A1",
@@ -2141,11 +2141,11 @@
       "local_verbs": 4845,
       "db_nouns": 32341,
       "db_verbs": 4845,
-      "data_version": 134,
+      "data_version": 135,
       "candidates_checked": 20025,
       "last_sync_result": "paused: time budget used; the next run continues",
-      "requests": 607,
-      "rate_limited": 103,
+      "requests": 609,
+      "rate_limited": 102,
       "problems": [],
       "actions": [],
       "saved_to_supabase": "saved"

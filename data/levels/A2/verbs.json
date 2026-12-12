@@ -14730,10 +14730,10 @@
     ],
     "prepositions": [
       "auf+A",
-      "in+A",
-      "in+D"
+      "in+D",
+      "in+A"
     ],
-    "usage_pattern_raw": "Akk., auf+A, in+A, in+D",
+    "usage_pattern_raw": "Akk., auf+A, in+D, in+A",
     "indicative": {
       "Präsens": {
         "ich": "zeichne ein",
@@ -14861,8 +14861,8 @@
     "rank": 21321,
     "zipf": 2.18,
     "first_seen": "2026-10-22T12:48:36+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "e166a77c410c80d1"
+    "updated_at": "2026-12-12T09:42:09+00:00",
+    "hash": "2e938920f13305af"
   },
   {
     "id": "einziehen",
@@ -31978,15 +31978,15 @@
       "Dat"
     ],
     "prepositions": [
-      "nach+D",
-      "aus+D",
-      "auf+A",
-      "von+D",
       "über+A",
+      "auf+A",
+      "aus+D",
       "bis+A",
-      "in+A"
+      "von+D",
+      "in+A",
+      "nach+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., nach+D, aus+D, auf+A, von+D, über+A, bis+A, in+A",
+    "usage_pattern_raw": "Akk., Dat., über+A, auf+A, aus+D, bis+A, von+D, in+A, nach+D",
     "indicative": {
       "Präsens": {
         "ich": "springe",
@@ -32132,8 +32132,8 @@
     "rank": 1832,
     "zipf": 4.26,
     "first_seen": "2026-10-22T13:17:47+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "658f273985aa1b2f"
+    "updated_at": "2026-12-12T09:41:49+00:00",
+    "hash": "db1a32125515c4b9"
   },
   {
     "id": "spu3len",
