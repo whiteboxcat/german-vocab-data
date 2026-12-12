@@ -1340,12 +1340,12 @@
       "Akk"
     ],
     "prepositions": [
-      "zu+D",
       "auf+A",
+      "zu+D",
       "auf+D",
       "von+D"
     ],
-    "usage_pattern_raw": "Akk., zu+D, auf+A, auf+D, von+D",
+    "usage_pattern_raw": "Akk., auf+A, zu+D, auf+D, von+D",
     "indicative": {
       "Präsens": {
         "ich": "stelle ab",
@@ -1505,8 +1505,8 @@
     "rank": 4885,
     "zipf": 3.7,
     "first_seen": "2026-10-22T23:21:58+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "ca92041776fa9da3"
+    "updated_at": "2026-12-12T18:45:51+00:00",
+    "hash": "7c6d02c9897e59f2"
   },
   {
     "id": "abwechseln",
@@ -3990,11 +3990,11 @@
     ],
     "prepositions": [
       "wegen+D",
-      "wegen+G",
       "über+A",
+      "wegen+G",
       "über+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., wegen+D, wegen+G, über+A, über+D",
+    "usage_pattern_raw": "sich+A, Akk., wegen+D, über+A, wegen+G, über+D",
     "indicative": {
       "Präsens": {
         "ich": "rege auf",
@@ -4145,8 +4145,8 @@
     "rank": 3484,
     "zipf": 3.9,
     "first_seen": "2026-10-23T12:43:59+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "9ad52a339285d230"
+    "updated_at": "2026-12-12T23:22:15+00:00",
+    "hash": "b4b0a23c914450ed"
   },
   {
     "id": "aufsagen",
@@ -5312,12 +5312,12 @@
       "Akk"
     ],
     "prepositions": [
-      "vor+D",
+      "über+A",
       "aus+D",
       "mit+D",
-      "über+A"
+      "vor+D"
     ],
-    "usage_pattern_raw": "Akk., vor+D, aus+D, mit+D, über+A",
+    "usage_pattern_raw": "Akk., über+A, aus+D, mit+D, vor+D",
     "indicative": {
       "Präsens": {
         "ich": "packe aus",
@@ -5462,8 +5462,8 @@
     "rank": 6439,
     "zipf": 3.52,
     "first_seen": "2026-10-23T11:48:17+00:00",
-    "updated_at": "2026-11-27T17:43:37+00:00",
-    "hash": "951098fa5f6b48ff"
+    "updated_at": "2026-12-12T23:12:33+00:00",
+    "hash": "f79b9571affcd624"
   },
   {
     "id": "ausrichten",

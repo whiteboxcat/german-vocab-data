@@ -12181,11 +12181,11 @@
       "Akk"
     ],
     "prepositions": [
-      "durch+A",
       "bei+D",
+      "durch+A",
       "von+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., durch+A, bei+D, von+D, als",
+    "usage_pattern_raw": "sich+A, Akk., bei+D, durch+A, von+D, als",
     "indicative": {
       "Präsens": {
         "ich": "löse ab",
@@ -12345,8 +12345,8 @@
     "rank": 7641,
     "zipf": 3.4,
     "first_seen": "2026-10-15T23:27:56+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "08060fcbac82b2ef"
+    "updated_at": "2026-12-12T22:30:48+00:00",
+    "hash": "3ec56fde63e88d81"
   },
   {
     "id": "abmagern",
@@ -326045,10 +326045,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "mit+D, über+A",
+    "usage_pattern_raw": "über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "tratsche",
@@ -326192,8 +326192,8 @@
     "rank": 17603,
     "zipf": 2.46,
     "first_seen": "2026-10-15T23:13:53+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "f10bb68ed16a2554"
+    "updated_at": "2026-12-12T21:21:36+00:00",
+    "hash": "d0d09358ef99fc9e"
   },
   {
     "id": "traumatisieren",
