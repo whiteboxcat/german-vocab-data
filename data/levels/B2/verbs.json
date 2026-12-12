@@ -36147,14 +36147,14 @@
       "Dat"
     ],
     "prepositions": [
-      "unter+A",
-      "nach+D",
-      "durch+A",
       "bis+A",
+      "in+D",
       "in+A",
-      "in+D"
+      "nach+D",
+      "unter+A",
+      "durch+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., Dat., unter+A, nach+D, durch+A, bis+A, in+A, in+D",
+    "usage_pattern_raw": "sich+A, Akk., Dat., bis+A, in+D, in+A, nach+D, unter+A, durch+A",
     "indicative": {
       "Präsens": {
         "ich": "grabe",
@@ -36294,8 +36294,8 @@
     "rank": 2400,
     "zipf": 4.11,
     "first_seen": "2026-10-21T11:51:35+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "240a7dd696c77c0f"
+    "updated_at": "2026-12-11T19:53:21+00:00",
+    "hash": "415c56bcefce8feb"
   },
   {
     "id": "gru3beln",
@@ -41049,13 +41049,13 @@
     ],
     "prepositions": [
       "gegen+A",
-      "wegen+D",
-      "um+A",
       "auf+A",
-      "bei+D",
-      "über+A"
+      "um+A",
+      "über+A",
+      "wegen+D",
+      "bei+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., gegen+A, wegen+D, um+A, auf+A, bei+D, über+A",
+    "usage_pattern_raw": "Akk., Dat., gegen+A, auf+A, um+A, über+A, wegen+D, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "klage",
@@ -41203,8 +41203,8 @@
     "rank": 1794,
     "zipf": 4.27,
     "first_seen": "2026-10-21T12:23:57+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "f38be8d6b71af162"
+    "updated_at": "2026-12-11T19:54:49+00:00",
+    "hash": "9133bebab31b1776"
   },
   {
     "id": "klammern",
@@ -66522,10 +66522,10 @@
       "Dat"
     ],
     "prepositions": [
-      "mit+D",
-      "in+A"
+      "in+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., Dat., mit+D, in+A",
+    "usage_pattern_raw": "sich+A, Akk., Dat., in+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "versetze",
@@ -66677,8 +66677,8 @@
     "rank": 3914,
     "zipf": 3.84,
     "first_seen": "2026-10-21T23:00:50+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "fbc9c9f89c4643da"
+    "updated_at": "2026-12-12T00:02:22+00:00",
+    "hash": "475982c7d51f2984"
   },
   {
     "id": "versinken",

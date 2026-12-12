@@ -18668,11 +18668,11 @@
       "Dat"
     ],
     "prepositions": [
+      "aus+D",
       "an+A",
-      "mit+D",
-      "aus+D"
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, sich+D, Akk., Dat., an+A, mit+D, aus+D",
+    "usage_pattern_raw": "sich+A, sich+D, Akk., Dat., aus+D, an+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "breche",
@@ -18819,8 +18819,8 @@
     "rank": 1665,
     "zipf": 4.31,
     "first_seen": "2026-10-08T21:15:02+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "ec486dc4137891d0"
+    "updated_at": "2026-12-11T19:51:13+00:00",
+    "hash": "9e44f9d62f60baf6"
   },
   {
     "id": "brennen",
@@ -20746,12 +20746,12 @@
       "Akk"
     ],
     "prepositions": [
-      "bei+D",
+      "in+D",
       "unter+D",
       "in+A",
-      "in+D"
+      "bei+D"
     ],
-    "usage_pattern_raw": "Akk., bei+D, unter+D, in+A, in+D",
+    "usage_pattern_raw": "Akk., in+D, unter+D, in+A, bei+D",
     "indicative": {
       "Präsens": {
         "ich": "breche ein",
@@ -20901,8 +20901,8 @@
     "rank": 8830,
     "zipf": 3.25,
     "first_seen": "2026-10-21T13:11:14+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "5e1c81c515ce9f05"
+    "updated_at": "2026-12-11T19:51:22+00:00",
+    "hash": "b53c26c7e95aa466"
   },
   {
     "id": "einbringen",
@@ -55396,11 +55396,11 @@
       "Dat"
     ],
     "prepositions": [
-      "zwischen+D",
+      "in+D",
       "bei+D",
-      "in+D"
+      "zwischen+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., zwischen+D, bei+D, in+D",
+    "usage_pattern_raw": "Akk., Dat., in+D, bei+D, zwischen+D",
     "indicative": {
       "Präsens": {
         "ich": "vermitt(e)le",
@@ -55556,8 +55556,8 @@
     "rank": 1746,
     "zipf": 4.29,
     "first_seen": "2026-10-21T12:28:30+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "9639404dce580853"
+    "updated_at": "2026-12-11T19:51:45+00:00",
+    "hash": "c381bcfb8a57bc00"
   },
   {
     "id": "vernehmen",
