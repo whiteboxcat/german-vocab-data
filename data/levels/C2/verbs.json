@@ -19717,11 +19717,11 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "von+D",
       "über+A",
-      "in+D"
+      "in+D",
+      "von+D"
     ],
-    "usage_pattern_raw": "von+D, über+A, in+D",
+    "usage_pattern_raw": "über+A, in+D, von+D",
     "indicative": {
       "Präsens": {
         "ich": "steige ab",
@@ -19868,8 +19868,8 @@
     "rank": 7234,
     "zipf": 3.44,
     "first_seen": "2026-10-16T12:20:23+00:00",
-    "updated_at": "2026-12-06T03:22:03+00:00",
-    "hash": "5699ce9723e2c9cb"
+    "updated_at": "2026-12-13T18:02:03+00:00",
+    "hash": "d680931c9b84b59e"
   },
   {
     "id": "abstillen",
