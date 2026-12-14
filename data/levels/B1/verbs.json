@@ -5081,11 +5081,11 @@
       "Akk"
     ],
     "prepositions": [
-      "an+A",
       "zu+D",
-      "mit+D"
+      "mit+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., an+A, zu+D, mit+D",
+    "usage_pattern_raw": "sich+A, Akk., zu+D, mit+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "stelle an",
@@ -5247,8 +5247,8 @@
     "rank": 3196,
     "zipf": 3.95,
     "first_seen": "2026-10-24T21:51:34+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "57dadbdfe3fb711b"
+    "updated_at": "2026-12-14T06:12:14+00:00",
+    "hash": "0383855d14798bb8"
   },
   {
     "id": "anstrengen",
@@ -28954,10 +28954,10 @@
       "Akk"
     ],
     "prepositions": [
-      "an+A",
-      "an+D"
+      "an+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., an+A, an+D",
+    "usage_pattern_raw": "sich+A, Akk., an+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "halte fest",
@@ -29122,8 +29122,8 @@
     "rank": 2271,
     "zipf": 4.14,
     "first_seen": "2026-10-25T12:31:43+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "464925ad2bb805af"
+    "updated_at": "2026-12-14T09:30:54+00:00",
+    "hash": "622d6aec3a2b7107"
   },
   {
     "id": "festlegen",

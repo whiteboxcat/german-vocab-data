@@ -41880,12 +41880,12 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+A",
       "bei+D",
-      "für+A",
-      "in+D"
+      "auf+A",
+      "in+D",
+      "für+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., auf+A, bei+D, für+A, in+D",
+    "usage_pattern_raw": "sich+A, Akk., bei+D, auf+A, in+D, für+A",
     "indicative": {
       "Präsens": {
         "ich": "trainiere",
@@ -42023,8 +42023,8 @@
     "rank": 2252,
     "zipf": 4.15,
     "first_seen": "2026-10-25T12:06:32+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "c1654c89dfed82fd"
+    "updated_at": "2026-12-14T09:06:14+00:00",
+    "hash": "524a5dfb6854ced4"
   },
   {
     "id": "treffen",
@@ -43305,10 +43305,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "bei+D"
+      "bei+D",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, bei+D",
+    "usage_pattern_raw": "Akk., bei+D, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "unterschreibe",
@@ -43448,8 +43448,8 @@
     "rank": 2169,
     "zipf": 4.17,
     "first_seen": "2026-10-24T21:46:00+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "b82cf7680eb371dd"
+    "updated_at": "2026-12-14T05:52:55+00:00",
+    "hash": "0d81f0caae87c63e"
   },
   {
     "id": "unterstreichen",

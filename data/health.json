@@ -1,8 +1,8 @@
 {
   "latest": {
-    "check_date": "2026-12-13",
-    "checked_at": "2026-12-13T23:00:32+00:00",
-    "status": "ok",
+    "check_date": "2026-12-14",
+    "checked_at": "2026-12-14T10:44:04+00:00",
+    "status": "problem",
     "target_levels": [
       "A1",
       "A2",
@@ -20,14 +20,16 @@
     "unreadable": 213,
     "local_nouns": 32341,
     "local_verbs": 4845,
-    "db_nouns": 32341,
-    "db_verbs": 4845,
-    "data_version": 138,
+    "db_nouns": null,
+    "db_verbs": null,
+    "data_version": 139,
     "candidates_checked": 20025,
     "last_sync_result": "paused: time budget used; the next run continues",
-    "requests": 595,
-    "rate_limited": 103,
-    "problems": [],
+    "requests": 693,
+    "rate_limited": 86,
+    "problems": [
+      "Supabase unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    ],
     "actions": [],
     "saved_to_supabase": "saved"
   },
@@ -2179,6 +2181,40 @@
       "requests": 595,
       "rate_limited": 103,
       "problems": [],
+      "actions": [],
+      "saved_to_supabase": "saved"
+    },
+    {
+      "check_date": "2026-12-14",
+      "checked_at": "2026-12-14T10:44:04+00:00",
+      "status": "problem",
+      "target_levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "source_nouns": 32515,
+      "source_verbs": 4880,
+      "downloaded_nouns": 32339,
+      "downloaded_verbs": 4843,
+      "waiting_nouns": 0,
+      "waiting_verbs": 0,
+      "unreadable": 213,
+      "local_nouns": 32341,
+      "local_verbs": 4845,
+      "db_nouns": null,
+      "db_verbs": null,
+      "data_version": 139,
+      "candidates_checked": 20025,
+      "last_sync_result": "paused: time budget used; the next run continues",
+      "requests": 693,
+      "rate_limited": 86,
+      "problems": [
+        "Supabase unreachable: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
       "actions": [],
       "saved_to_supabase": "saved"
     }

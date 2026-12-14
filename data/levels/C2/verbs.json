@@ -4319,7 +4319,7 @@
     "prepositions": [
       "von+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., Dat., von+D",
+    "usage_pattern_raw": "sich+A, Dat., Akk., von+D",
     "indicative": {
       "Präsens": {
         "ich": "drehe ab",
@@ -4434,8 +4434,8 @@
     "rank": 10742,
     "zipf": 3.03,
     "first_seen": "2026-10-25T18:33:56+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "6ff0b92a3878db44"
+    "updated_at": "2026-12-14T10:31:14+00:00",
+    "hash": "232faf7b83c9bf26"
   },
   {
     "id": "abdrucken",
@@ -192858,7 +192858,7 @@
       "Akk"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "sich+A, Akk., wie, als",
+    "usage_pattern_raw": "sich+A, Akk., als, wie",
     "indicative": {
       "Präsens": {
         "ich": "gebärde",
@@ -192985,8 +192985,8 @@
     "rank": 12901,
     "zipf": 2.83,
     "first_seen": "2026-10-17T11:15:26+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "b6da8e2eac526f59"
+    "updated_at": "2026-12-14T08:42:57+00:00",
+    "hash": "a85164c3c28a081a"
   },
   {
     "id": "geba3ren",
@@ -279957,11 +279957,11 @@
       "Akk"
     ],
     "prepositions": [
+      "unter+D",
       "hinter+D",
-      "vor+D",
-      "unter+D"
+      "vor+D"
     ],
-    "usage_pattern_raw": "Akk., hinter+D, vor+D, unter+D",
+    "usage_pattern_raw": "Akk., unter+D, hinter+D, vor+D",
     "indicative": {
       "Präsens": {
         "ich": "rangiere",
@@ -280082,8 +280082,8 @@
     "rank": 11712,
     "zipf": 2.94,
     "first_seen": "2026-10-17T11:02:40+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "cddafbace36ed9c9"
+    "updated_at": "2026-12-14T07:51:55+00:00",
+    "hash": "554c850ddac0a4a1"
   },
   {
     "id": "rappeln",
@@ -284757,11 +284757,11 @@
       "Akk"
     ],
     "prepositions": [
-      "nach+D",
       "mit+D",
-      "um+A"
+      "um+A",
+      "nach+D"
     ],
-    "usage_pattern_raw": "sich, Akk., nach+D, mit+D, um+A",
+    "usage_pattern_raw": "sich, Akk., mit+D, um+A, nach+D",
     "indicative": {
       "Präsens": {
         "ich": "ringe",
@@ -284910,8 +284910,8 @@
     "rank": 2966,
     "zipf": 4.0,
     "first_seen": "2026-10-17T11:02:40+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2b86ee555799d467"
+    "updated_at": "2026-12-14T07:52:17+00:00",
+    "hash": "a1327f355cbb3da3"
   },
   {
     "id": "ritualisieren",
