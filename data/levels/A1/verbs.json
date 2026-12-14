@@ -34994,10 +34994,10 @@
       "Akk"
     ],
     "prepositions": [
-      "an+D",
-      "nach+D"
+      "nach+D",
+      "an+D"
     ],
-    "usage_pattern_raw": "Akk., an+D, nach+D",
+    "usage_pattern_raw": "Akk., nach+D, an+D",
     "indicative": {
       "Präsens": {
         "ich": "rieche",
@@ -35058,7 +35058,6 @@
       "smell",
       "scent",
       "stink",
-      "emit",
       "emit odor",
       "flavour of",
       "nose",
@@ -35070,7 +35069,8 @@
       "smell of",
       "sniff",
       "sniff (at)",
-      "take a smell (at)"
+      "take a smell (at)",
+      "emit"
     ],
     "definitions_de": [
       "den Geruch von etwas mit der Nase wahrnehmen, einen Geruch wahrnehmen, schnuppern, schnüffeln",
@@ -35140,8 +35140,8 @@
     "rank": 3763,
     "zipf": 3.86,
     "first_seen": "2026-10-25T22:21:21+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "88f928d0f5bdc7ec"
+    "updated_at": "2026-12-14T12:51:46+00:00",
+    "hash": "e16b5f12b4446251"
   },
   {
     "id": "rufen",

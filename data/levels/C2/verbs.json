@@ -58494,7 +58494,7 @@
     "prepositions": [
       "an+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., Dat., an+A",
+    "usage_pattern_raw": "sich+A, Dat., Akk., an+A",
     "indicative": {
       "Präsens": {
         "ich": "liefere aus",
@@ -58630,8 +58630,8 @@
     "rank": 8496,
     "zipf": 3.29,
     "first_seen": "2026-10-17T11:39:38+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "79640e2c97d028ca"
+    "updated_at": "2026-12-14T11:04:00+00:00",
+    "hash": "e860d93238b592b3"
   },
   {
     "id": "ausliegen",
@@ -146530,10 +146530,10 @@
       "Akk"
     ],
     "prepositions": [
-      "gegen+A",
-      "für+A"
+      "für+A",
+      "gegen+A"
     ],
-    "usage_pattern_raw": "Akk., gegen+A, für+A",
+    "usage_pattern_raw": "Akk., für+A, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "wechs(e)le ein",
@@ -146639,8 +146639,8 @@
     "rank": 22378,
     "zipf": 2.1,
     "first_seen": "2026-10-25T20:27:15+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "4ba7d9830dbd20e6"
+    "updated_at": "2026-12-14T11:46:51+00:00",
+    "hash": "27c16c811f4ed1ea"
   },
   {
     "id": "einwecken",
@@ -296619,7 +296619,7 @@
     "prepositions": [
       "von+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., von+D",
+    "usage_pattern_raw": "Dat., Akk., von+D",
     "indicative": {
       "Präsens": {
         "ich": "schmerze",
@@ -296753,8 +296753,8 @@
     "rank": 1046,
     "zipf": 4.53,
     "first_seen": "2026-10-17T11:43:30+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "54b5c02dc9f8f04d"
+    "updated_at": "2026-12-14T11:05:58+00:00",
+    "hash": "04804e58d11833ad"
   },
   {
     "id": "schmieden",

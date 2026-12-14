@@ -33451,10 +33451,10 @@
       "Akk"
     ],
     "prepositions": [
-      "an+D",
-      "mit+D"
+      "mit+D",
+      "an+D"
     ],
-    "usage_pattern_raw": "Akk., an+D, mit+D",
+    "usage_pattern_raw": "Akk., mit+D, an+D",
     "indicative": {
       "Präsens": {
         "ich": "experimentiere",
@@ -33578,8 +33578,8 @@
     "rank": 7730,
     "zipf": 3.39,
     "first_seen": "2026-10-25T21:59:19+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "e4dffc85dfbe463a"
+    "updated_at": "2026-12-14T13:24:19+00:00",
+    "hash": "7c955a1f84292a79"
   },
   {
     "id": "explodieren",
@@ -70445,7 +70445,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Akk., Dat.",
+    "usage_pattern_raw": "Dat., Akk.",
     "indicative": {
       "Präsens": {
         "ich": "gebe vor",
@@ -70591,8 +70591,8 @@
     "rank": 7866,
     "zipf": 3.38,
     "first_seen": "2026-10-25T21:43:36+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "3937e00b790f0656"
+    "updated_at": "2026-12-14T13:21:35+00:00",
+    "hash": "4264587ba4fc47cd"
   },
   {
     "id": "vorsprechen",

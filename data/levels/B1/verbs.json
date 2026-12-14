@@ -16340,7 +16340,7 @@
     "prepositions": [
       "mit+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., mit+D",
+    "usage_pattern_raw": "Dat., Akk., mit+D",
     "indicative": {
       "Präsens": {
         "ich": "bestreiche",
@@ -16479,8 +16479,8 @@
     "rank": 13198,
     "zipf": 2.8,
     "first_seen": "2026-10-25T21:38:21+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "c5b7a8f7cd5b695e"
+    "updated_at": "2026-12-14T13:06:07+00:00",
+    "hash": "e7b06fcb9a7aab8d"
   },
   {
     "id": "beteiligen",
@@ -45458,13 +45458,13 @@
     ],
     "prepositions": [
       "mit+D",
-      "auf+A",
+      "in+A",
       "durch+A",
+      "auf+A",
       "von+D",
-      "zwischen+A",
-      "in+A"
+      "zwischen+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, auf+A, durch+A, von+D, zwischen+A, in+A",
+    "usage_pattern_raw": "sich+A, Akk., mit+D, in+A, durch+A, auf+A, von+D, zwischen+A",
     "indicative": {
       "Präsens": {
         "ich": "schiebe",
@@ -45601,8 +45601,8 @@
     "rank": 2325,
     "zipf": 4.13,
     "first_seen": "2026-10-25T23:01:51+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "b0c4656ef76a7de3"
+    "updated_at": "2026-12-14T13:09:57+00:00",
+    "hash": "fff9c63959ece9d8"
   },
   {
     "id": "schiefgehen",
@@ -49905,12 +49905,12 @@
       "Akk"
     ],
     "prepositions": [
-      "an+A",
       "zu+D",
+      "auf+A",
       "gegen+A",
-      "auf+A"
+      "an+A"
     ],
-    "usage_pattern_raw": "Akk., an+A, zu+D, gegen+A, auf+A",
+    "usage_pattern_raw": "Akk., zu+D, auf+A, gegen+A, an+A",
     "indicative": {
       "Präsens": {
         "ich": "stoße",
@@ -50052,8 +50052,8 @@
     "rank": 2422,
     "zipf": 4.11,
     "first_seen": "2026-10-25T22:53:34+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2a426989f688c92b"
+    "updated_at": "2026-12-14T13:02:45+00:00",
+    "hash": "256a12fe92b60017"
   },
   {
     "id": "streichen",
@@ -59992,7 +59992,7 @@
       "vor+D",
       "gegen+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., Dat., vor+D, gegen+A",
+    "usage_pattern_raw": "sich+A, Dat., Akk., vor+D, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "wehre",
@@ -60119,8 +60119,8 @@
     "rank": 2302,
     "zipf": 4.14,
     "first_seen": "2026-10-25T21:44:17+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "567a05424aa8a057"
+    "updated_at": "2026-12-14T13:06:28+00:00",
+    "hash": "683010e1244e4dcd"
   },
   {
     "id": "weiterbilden",
