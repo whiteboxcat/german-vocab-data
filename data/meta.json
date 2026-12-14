@@ -1,7 +1,7 @@
 {
-  "data_version": 140,
-  "last_run": "2026-12-14T16:01:46+00:00",
-  "last_run_result": "paused: time budget used; the next run continues",
+  "data_version": 141,
+  "last_run": "2026-12-14T23:23:33+00:00",
+  "last_run_result": "paused: site is rate-limiting (6 rate-limit answers in a row); the next run continues",
   "target_levels": [
     "A1",
     "A2",
@@ -15,19 +15,20 @@
     "verbs": 4845
   },
   "source": "Netzverb (https://www.verbformen.de/), CC BY-SA 4.0",
-  "changed_at": "2026-12-14T14:10:48+00:00",
+  "changed_at": "2026-12-14T20:36:52+00:00",
   "last_run_stats": {
     "results": {
-      "unchanged": 486,
-      "updated": 11,
-      "parse_error": 2
+      "unchanged": 365,
+      "updated": 3,
+      "parse_error": 1,
+      "http_0": 3
     },
-    "requests": 601,
-    "rate_limited": 102,
-    "errors": 1,
-    "minutes": 299.5,
-    "waited_minutes": 150.5,
-    "seconds_per_request": 29.9,
+    "requests": 440,
+    "rate_limited": 71,
+    "errors": 17,
+    "minutes": 225.5,
+    "waited_minutes": 110.5,
+    "seconds_per_request": 30.7,
     "final_delay": 20.0
   },
   "counts_by_level": {

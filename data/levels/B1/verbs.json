@@ -354,13 +354,13 @@
       "Akk"
     ],
     "prepositions": [
+      "durch+A",
+      "auf+A",
       "von+D",
       "aus+D",
-      "durch+A",
-      "gegen+A",
-      "auf+A"
+      "gegen+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., von+D, aus+D, durch+A, gegen+A, auf+A",
+    "usage_pattern_raw": "sich+A, Akk., durch+A, auf+A, von+D, aus+D, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "hebe ab",
@@ -524,8 +524,8 @@
     "rank": 5105,
     "zipf": 3.67,
     "first_seen": "2026-10-26T12:22:58+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "d335aa8bc205da71"
+    "updated_at": "2026-12-14T20:14:54+00:00",
+    "hash": "93d1693c810d6681"
   },
   {
     "id": "abkaufen",
@@ -48285,11 +48285,11 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "in+D",
+      "um+A",
       "in+A",
-      "um+A"
+      "in+D"
     ],
-    "usage_pattern_raw": "in+D, in+A, um+A",
+    "usage_pattern_raw": "um+A, in+A, in+D",
     "indicative": {
       "Präsens": {
         "ich": "sinke",
@@ -48434,8 +48434,8 @@
     "rank": 2419,
     "zipf": 4.11,
     "first_seen": "2026-10-26T12:43:06+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "fe4d79f5acf71352"
+    "updated_at": "2026-12-14T20:20:47+00:00",
+    "hash": "4528a5d045fbb48d"
   },
   {
     "id": "spekulieren",
