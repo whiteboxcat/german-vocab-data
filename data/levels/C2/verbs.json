@@ -4756,12 +4756,12 @@
       "Akk"
     ],
     "prepositions": [
-      "von+D",
+      "auf+A",
       "in+D",
       "gegen+A",
-      "auf+A"
+      "von+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., von+D, in+D, gegen+A, auf+A",
+    "usage_pattern_raw": "sich+A, Akk., auf+A, in+D, gegen+A, von+D",
     "indicative": {
       "Präsens": {
         "ich": "drücke ab",
@@ -4920,8 +4920,8 @@
     "rank": 10092,
     "zipf": 3.1,
     "first_seen": "2026-10-18T12:20:02+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "010f31622f6c1b54"
+    "updated_at": "2026-12-15T15:53:47+00:00",
+    "hash": "233e11e89259cbb9"
   },
   {
     "id": "abdunkeln",
@@ -18262,12 +18262,12 @@
       "Akk"
     ],
     "prepositions": [
-      "gegen+A",
-      "an+D",
       "vor+D",
-      "vor+A"
+      "an+D",
+      "vor+A",
+      "gegen+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., gegen+A, an+D, vor+D, vor+A",
+    "usage_pattern_raw": "sich+A, Akk., vor+D, an+D, vor+A, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "sichere ab",
@@ -18422,8 +18422,8 @@
     "rank": 8095,
     "zipf": 3.34,
     "first_seen": "2026-10-18T12:08:51+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "d5dbe4eba79a3588"
+    "updated_at": "2026-12-15T15:14:27+00:00",
+    "hash": "147804a2ede33826"
   },
   {
     "id": "absondern",
@@ -112967,10 +112967,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "an+A",
-      "gegen+A"
+      "gegen+A",
+      "an+A"
     ],
-    "usage_pattern_raw": "an+A, gegen+A",
+    "usage_pattern_raw": "gegen+A, an+A",
     "indicative": {
       "Präsens": {
         "ich": "brande",
@@ -113073,8 +113073,8 @@
     "rank": 21312,
     "zipf": 2.18,
     "first_seen": "2026-10-27T11:06:37+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "51c2e512abfff4e2"
+    "updated_at": "2026-12-15T15:49:43+00:00",
+    "hash": "c8a4b667a380d399"
   },
   {
     "id": "brandschatzen",

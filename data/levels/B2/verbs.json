@@ -3315,10 +3315,10 @@
       "Akk"
     ],
     "prepositions": [
-      "an+A",
-      "an+D"
+      "an+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "Akk., an+A, an+D",
+    "usage_pattern_raw": "Akk., an+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "docke an",
@@ -3424,8 +3424,8 @@
     "rank": 14240,
     "zipf": 2.71,
     "first_seen": "2026-10-27T00:08:41+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "7c7b41960f606c96"
+    "updated_at": "2026-12-15T12:58:33+00:00",
+    "hash": "823985cdc699e8ad"
   },
   {
     "id": "anfertigen",
@@ -75328,12 +75328,12 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "an+A",
-      "zu+D",
       "nach+D",
-      "in+A"
+      "in+A",
+      "zu+D",
+      "an+A"
     ],
-    "usage_pattern_raw": "an+A, zu+D, nach+D, in+A",
+    "usage_pattern_raw": "nach+D, in+A, zu+D, an+A",
     "indicative": {
       "Präsens": {
         "ich": "kehre zurück",
@@ -75465,8 +75465,8 @@
     "rank": 2434,
     "zipf": 4.11,
     "first_seen": "2026-10-26T23:57:36+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "1b8261b5047ba5c4"
+    "updated_at": "2026-12-15T12:56:50+00:00",
+    "hash": "4f443e769ce5031e"
   },
   {
     "id": "zusammenbinden",
