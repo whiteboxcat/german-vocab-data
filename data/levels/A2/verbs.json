@@ -8628,11 +8628,11 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
       "durch+A",
-      "für+A"
+      "für+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, durch+A, für+A",
+    "usage_pattern_raw": "Akk., durch+A, für+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "belohne",
@@ -8763,8 +8763,8 @@
     "rank": 7149,
     "zipf": 3.45,
     "first_seen": "2026-10-29T13:21:17+00:00",
-    "updated_at": "2026-12-05T03:33:57+00:00",
-    "hash": "41e0548a7bb099e8"
+    "updated_at": "2026-12-16T19:25:23+00:00",
+    "hash": "eef2491df4f5df1f"
   },
   {
     "id": "benehmen",
