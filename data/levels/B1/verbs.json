@@ -29829,12 +29829,12 @@
       "Akk"
     ],
     "prepositions": [
-      "von+D",
-      "aus+D",
       "zu+D",
-      "vor+D"
+      "vor+D",
+      "aus+D",
+      "von+D"
     ],
-    "usage_pattern_raw": "Akk., von+D, aus+D, zu+D, vor+D",
+    "usage_pattern_raw": "Akk., zu+D, vor+D, aus+D, von+D",
     "indicative": {
       "Präsens": {
         "ich": "fliehe",
@@ -29967,8 +29967,8 @@
     "rank": 2548,
     "zipf": 4.08,
     "first_seen": "2026-10-27T13:53:02+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "5bda953f8c7ef8d6"
+    "updated_at": "2026-12-15T23:28:14+00:00",
+    "hash": "003a1b76dba31b37"
   },
   {
     "id": "flies5en",
@@ -36830,15 +36830,15 @@
       "Dat"
     ],
     "prepositions": [
+      "in+A",
+      "an+D",
       "an+A",
       "aus+D",
-      "gegen+A",
-      "an+D",
       "auf+A",
       "bei+D",
-      "in+A"
+      "gegen+A"
     ],
-    "usage_pattern_raw": "Dat., Akk., an+A, aus+D, gegen+A, an+D, auf+A, bei+D, in+A",
+    "usage_pattern_raw": "Dat., Akk., in+A, an+D, an+A, aus+D, auf+A, bei+D, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "klopfe",
@@ -36985,8 +36985,8 @@
     "rank": 5067,
     "zipf": 3.68,
     "first_seen": "2026-10-28T00:01:56+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "3ea2345d42554f8a"
+    "updated_at": "2026-12-16T03:09:25+00:00",
+    "hash": "a54f891c40639ffb"
   },
   {
     "id": "komponieren",
