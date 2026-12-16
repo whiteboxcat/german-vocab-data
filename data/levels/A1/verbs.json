@@ -40717,14 +40717,14 @@
       "Akk"
     ],
     "prepositions": [
-      "aus+D",
-      "durch+A",
-      "gegen+A",
-      "auf+A",
       "in+A",
-      "über+A"
+      "durch+A",
+      "über+A",
+      "aus+D",
+      "auf+A",
+      "gegen+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., aus+D, durch+A, gegen+A, auf+A, in+A, über+A",
+    "usage_pattern_raw": "sich+A, Akk., in+A, durch+A, über+A, aus+D, auf+A, gegen+A",
     "indicative": {
       "Präsens": {
         "ich": "stürze",
@@ -40863,8 +40863,8 @@
     "rank": 2686,
     "zipf": 4.06,
     "first_seen": "2026-10-28T14:08:11+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "a508879575344aa6"
+    "updated_at": "2026-12-16T09:14:00+00:00",
+    "hash": "be1099515ca747cd"
   },
   {
     "id": "suchen",

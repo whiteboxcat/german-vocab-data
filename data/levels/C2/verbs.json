@@ -31510,10 +31510,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "an+D"
+      "an+D",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, an+D",
+    "usage_pattern_raw": "sich+A, Akk., an+D, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "fasse an",
@@ -31649,8 +31649,8 @@
     "rank": 4058,
     "zipf": 3.81,
     "first_seen": "2026-10-19T12:18:59+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "57eab17397c65b6d"
+    "updated_at": "2026-12-16T07:30:49+00:00",
+    "hash": "b4fa0a8e59e98625"
   },
   {
     "id": "anfechten",
@@ -208445,10 +208445,10 @@
     "reflexive_use": false,
     "objects": [],
     "prepositions": [
-      "über+D",
-      "über+A"
+      "über+A",
+      "über+D"
     ],
-    "usage_pattern_raw": "über+D, über+A",
+    "usage_pattern_raw": "über+A, über+D",
     "indicative": {
       "Präsens": {
         "ich": "herrsche",
@@ -208593,8 +208593,8 @@
     "rank": 3674,
     "zipf": 3.87,
     "first_seen": "2026-10-20T00:03:43+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "11d2158e530e4db8"
+    "updated_at": "2026-12-16T12:03:36+00:00",
+    "hash": "cbce6c825101e6d7"
   },
   {
     "id": "herru3hren",
@@ -280654,10 +280654,10 @@
     "reflexive_use": true,
     "objects": [],
     "prepositions": [
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich, mit+D, über+A",
+    "usage_pattern_raw": "sich, über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "ratsche",
@@ -280794,8 +280794,8 @@
     "rank": 18408,
     "zipf": 2.4,
     "first_seen": "2026-10-19T12:45:23+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "9c669aefd34215cd"
+    "updated_at": "2026-12-16T08:14:51+00:00",
+    "hash": "89895bc4987cf39a"
   },
   {
     "id": "ratschlagen",
@@ -301117,10 +301117,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "über+A"
+      "über+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, über+A",
+    "usage_pattern_raw": "Akk., über+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "schwatze",
@@ -301267,8 +301267,8 @@
     "rank": 15342,
     "zipf": 2.63,
     "first_seen": "2026-10-19T12:45:23+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "18e190872e5d0581"
+    "updated_at": "2026-12-16T08:15:34+00:00",
+    "hash": "26fe5298bbdefcae"
   },
   {
     "id": "schweinigeln",
