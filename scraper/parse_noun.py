@@ -36,6 +36,16 @@ def parse_noun(html: str, url: str) -> dict:
     if not lemma and articles:
         lemma = articles[0][1]
 
+    # Words that only exist in the plural (Eltern, Leute, Ferien) have no "Der Artikel lautet ..." sentence.
+    # The header line still shows the article: "A1 · Substantiv · unregelmäßig · -, - die Eltern".
+    plural_only = bool(re.search(r"nur (im )?Plural|Pluraletantum|hat keinen Singular", flat, re.I))
+    if not article_list and lemma:
+        m = re.search(rf"Substantiv\s*·.{{0,120}}?\b(der|die|das)\s+{re.escape(lemma)}\b", flat)
+        if m:
+            article_list = [m.group(1)]
+        elif plural_only:
+            article_list = ["die"]          # every plural takes "die"
+
     plural = None
     m = re.search(r'Nominativ Plural "([^"]+)"', flat)
     if m:
@@ -50,7 +60,6 @@ def parse_noun(html: str, url: str) -> dict:
         genitive = m.group(1)
 
     singular_only = plural is None and bool(re.search(r"nur (im )?Singular|kein Plural|Singularetantum", flat))
-    plural_only = bool(re.search(r"nur (im )?Plural|Pluraletantum", flat))
 
     return {
         "type": "noun",

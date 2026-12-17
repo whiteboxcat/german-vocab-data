@@ -36,6 +36,34 @@ def _conjugation_block(block: str) -> dict[str, dict[str, str]]:
     return out
 
 
+def _canonical_pattern(tokens: list[str]) -> list[str]:
+    """Put the usage pattern in a fixed order: reflexive, then cases, then prepositions A–Z.
+
+    verbformen lists the same pattern in a different order from one visit to the next
+    ("Akk., Dat., auf+A" / "Dat., Akk., auf+A"). Without a fixed order every re-check saw a "change".
+    """
+    def rank(t: str) -> tuple:
+        if t.startswith("sich"):
+            return (0, t)
+        if t in ("Akk.", "Dat.", "Gen."):
+            return (1, t)
+        return (2, t)
+    return sorted(dict.fromkeys(t for t in tokens if t), key=rank)
+
+
+def normalize_pattern_fields(rec: dict) -> bool:
+    """Put an already-saved verb record's pattern fields in canonical order. Returns True if anything changed."""
+    raw = rec.get("usage_pattern_raw")
+    if not raw:
+        return False
+    tokens = _canonical_pattern([t.strip() for t in raw.split(",")])
+    new_raw = ", ".join(tokens)
+    preps = [t for t in tokens if re.fullmatch(r"[a-zäöüß]+\+[ADG]", t) and not t.startswith("sich")]
+    changed = new_raw != raw or preps != rec.get("prepositions")
+    rec["usage_pattern_raw"], rec["prepositions"] = new_raw, preps
+    return changed
+
+
 def parse_verb(html: str, url: str) -> dict:
     soup = soupify(html)
     text = norm_quotes(to_text(soup))
@@ -85,7 +113,9 @@ def parse_verb(html: str, url: str) -> dict:
         if s.startswith("(") and s.endswith(")") and re.search(r"\+[ADG]\b|Akk\.|Dat\.|Gen\.|\bsich\b", s):
             pattern_raw = s[1:-1]
             break
-    pattern_tokens = [t.strip() for t in pattern_raw.split(",")] if pattern_raw else []
+    pattern_tokens = _canonical_pattern([t.strip() for t in pattern_raw.split(",")]) if pattern_raw else []
+    if pattern_raw:
+        pattern_raw = ", ".join(pattern_tokens)
     objects = sorted({{"Akk.": "Akk", "Dat.": "Dat", "Gen.": "Gen"}[t] for t in pattern_tokens if t in {"Akk.", "Dat.", "Gen."}})
     prepositions = [t for t in pattern_tokens if re.fullmatch(r"[a-zäöüß]+\+[ADG]", t) and not t.startswith("sich")]
     reflexive_use = any(t.startswith("sich") for t in pattern_tokens) or (infinitive or "").startswith("sich ")

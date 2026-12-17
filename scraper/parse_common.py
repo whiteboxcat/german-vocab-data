@@ -14,7 +14,7 @@ from .textutil import (
 BASE = "https://www.verbformen.de/"
 
 # Bump this whenever a parser fix should be applied to words already saved (see scraper/reparse.py).
-PARSER_VERSION = 4   # 2: whole example sentences · 3: synonyms · 4: imperative
+PARSER_VERSION = 5   # 2: whole example sentences · 3: synonyms · 4: imperative · 5: long meanings, plural-only nouns, no sentence-as-meaning
 
 
 def parse_level(text: str) -> str | None:
@@ -26,8 +26,30 @@ def parse_level(text: str) -> str | None:
     return m.group(1) if m else None
 
 
+MAX_ENGLISH_CHARS = 390   # a list longer than this (e.g. "Anlage", "abnehmen": 40+ meanings) is cut after its first items
+
+
+def _is_example_line(img: BeautifulSoup) -> bool:
+    """True if this English flag belongs to an example sentence rather than the meanings list."""
+    if img.find_parent("li"):
+        return True
+    block = img.find_parent(["p", "div"])
+    return bool(block and block.get_text(" ", strip=True).startswith("\u00bb"))
+
+
+def looks_like_sentence(text: str) -> bool:
+    t = text.strip()
+    return t.endswith((".", "!", "?")) or t.startswith("\u00bb")
+
+
 def parse_english(soup: BeautifulSoup) -> list[str]:
-    """English meanings. Prefer the 'Übersetzungen' section, fall back to the first English flag on the page."""
+    """English meanings. Prefer the 'Übersetzungen' section, fall back to the first English flag on the page.
+
+    Rules learned from real pages:
+      * a meanings list longer than MAX_ENGLISH_CHARS is cut to its first items, never rejected
+        (shorter lists are kept whole, exactly as before);
+      * an example sentence is never a meaning (pages without any translation have only example flags).
+    """
     candidates = []
     h = find_heading(soup, "Übersetzungen")
     if h:
@@ -36,12 +58,21 @@ def parse_english(soup: BeautifulSoup) -> list[str]:
                 candidates.append(text_after_img(el))
                 break
     for img in soup.find_all("img"):
-        if english_img(img) and not img.find_parent("a"):
+        if english_img(img) and not img.find_parent("a") and not _is_example_line(img):
             candidates.append(text_after_img(img))
             break
     for c in candidates:
-        if c and len(c) < 400:
-            return _dedupe(split_list(c))
+        if c and len(c) < 3000 and not looks_like_sentence(c):
+            items = _dedupe(split_list(c))
+            if len(c) < MAX_ENGLISH_CHARS + 10:
+                return items
+            kept, size = [], 0
+            for it in items:
+                if kept and size + len(it) + 2 > MAX_ENGLISH_CHARS:
+                    break
+                kept.append(it)
+                size += len(it) + 2
+            return kept
     return []
 
 

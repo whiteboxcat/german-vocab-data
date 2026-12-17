@@ -17,6 +17,8 @@ import requests
 
 from .config import SEEDS_DIR, current_interval_days, load_config
 from .http import OutOfTime, PoliteClient, RateLimited
+from .manual import HOLD_FOR_REVIEW, apply_manual_english
+from .parse_common import looks_like_sentence
 from .parse_noun import REQUIRED_NOUN_FIELDS, parse_noun
 from .parse_search import page_has_results, parse_search, slug_from_url
 from .parse_verb import REQUIRED_VERB_FIELDS, parse_verb
@@ -240,13 +242,29 @@ def fetch_entry(client: PoliteClient, store: Store, e: dict, targets: set[str]) 
             store.changes.append({"key": key, "change": f"level_changed_to_{rec['level']}"})
         return "excluded"
 
+    rec = apply_manual_english(rec, key)
     missing = [f for f in required if not rec.get(f)]
+    if key in HOLD_FOR_REVIEW:
+        missing = ["review"]
+    if missing == ["english"]:
+        # The source simply has no translation (names, places, rare words). Not a parser problem:
+        # skip it, and look again at the normal re-check in case the site adds one later.
+        old_rec = store.records[kind].get(slug)
+        if old_rec is None or any(looks_like_sentence(x) for x in old_rec.get("english", [])):
+            if old_rec is not None:   # earlier versions saved an example sentence as the meaning
+                del store.records[kind][slug]
+                store.changes.append({"key": key, "change": "removed_bad_meaning"})
+            reg["status"] = "excluded"
+            reg["excluded_reason"] = "no English translation on the source"
+            reg.pop("parse_error", None)
+            return "excluded"
     if missing:
         archive_html(kind, slug, resp.text, sub="_parse_errors")
         reg["parse_error"] = missing
         print(f"  ! {key}: could not read {missing} — kept previous data, saved page to archive/_parse_errors/")
         return "parse_error"
     reg.pop("parse_error", None)
+    reg.pop("excluded_reason", None)
     reg["status"] = "included"
 
     old = store.records[kind].get(slug)

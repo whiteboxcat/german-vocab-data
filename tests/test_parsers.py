@@ -103,3 +103,59 @@ def test_imperative_on_real_page():
     v = parse_verb(load("verb_waschen_live.html"), "https://www.verbformen.de/konjugation/waschen.htm")
     assert v["imperative"] == ["wasche (du)", "waschen wir", "wascht (ihr)", "waschen Sie"], v["imperative"]
     assert v["indicative"]["Präsens"]["du"] == "wäschst"
+
+
+# --- parser v5: pages that used to fail or give wrong meanings (real saved pages) --------------------------------
+import gzip
+
+
+def load_gz(name):
+    return gzip.open(FX / name, "rt", encoding="utf-8").read()
+
+
+def test_plural_only_noun_gets_article_die():
+    n = parse_noun(load_gz("noun_Eltern.html.gz"), "https://www.verbformen.de/deklination/substantive/Eltern.htm")
+    assert n["article"] == "die" and n["plural_only"] is True
+    assert n["plural"] == "Eltern" and n["english"][:2] == ["parents", "Father and mother"]
+
+
+def test_noun_with_very_long_meaning_list_is_cut_not_rejected():
+    n = parse_noun(load_gz("noun_Anlage.html.gz"), "u")
+    assert n["article"] == "die" and n["english"][0] == "attachment"
+    assert 3 <= len(n["english"]) < 60 and len(", ".join(n["english"])) <= 400
+
+
+def test_verb_with_very_long_meaning_list_is_cut_not_rejected():
+    v = parse_verb(load_gz("verb_abnehmen.html.gz"), "u")
+    assert v["english"][:3] == ["take off", "decrease", "lose weight"] and len(", ".join(v["english"])) <= 400
+
+
+def test_example_sentence_is_never_used_as_the_meaning():
+    n = parse_noun(load_gz("noun_Poster.html.gz"), "u")
+    assert n["english"] == ["poster"]
+    d = parse_noun(load_gz("noun_Deutsche.html.gz"), "u")      # page has no translation at all
+    assert d["english"] == []
+
+
+def test_manual_english_only_fills_gaps():
+    from scraper.manual import apply_manual_english
+    rec = apply_manual_english({"english": []}, "noun:Deutsche")
+    assert rec["english"][0] == "German (language)" and rec["english_source"] == "manual"
+    keep = apply_manual_english({"english": ["from the site"]}, "noun:Deutsche")
+    assert keep["english"] == ["from the site"] and "english_source" not in keep
+
+
+def test_usage_pattern_order_is_stable():
+    from scraper.parse_verb import _canonical_pattern, normalize_pattern_fields
+    a = _canonical_pattern(["sich+D", "sich+A", "Akk.", "Dat.", "auf+A", "in+A"])
+    b = _canonical_pattern(["Dat.", "in+A", "Akk.", "auf+A", "sich+A", "sich+D"])
+    assert a == b == ["sich+A", "sich+D", "Akk.", "Dat.", "auf+A", "in+A"]
+    rec = {"usage_pattern_raw": "Akk., mit+D, an+A, an+D", "prepositions": ["mit+D", "an+A", "an+D"]}
+    assert normalize_pattern_fields(rec) is True
+    assert rec["usage_pattern_raw"] == "Akk., an+A, an+D, mit+D" and rec["prepositions"] == ["an+A", "an+D", "mit+D"]
+    assert normalize_pattern_fields(rec) is False
+
+
+def test_homograph_pages_can_be_held_back():
+    from scraper.manual import HOLD_FOR_REVIEW
+    assert "noun:Stift" in HOLD_FOR_REVIEW
