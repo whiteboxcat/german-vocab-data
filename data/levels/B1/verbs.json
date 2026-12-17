@@ -6894,7 +6894,7 @@
     "prepositions": [
       "auf+A"
     ],
-    "usage_pattern_raw": "sich+D, sich+A, Akk., Dat., auf+A",
+    "usage_pattern_raw": "sich+D, sich+A, Dat., Akk., auf+A",
     "indicative": {
       "Präsens": {
         "ich": "lade auf",
@@ -7041,8 +7041,8 @@
     "rank": 6816,
     "zipf": 3.48,
     "first_seen": "2026-10-30T00:10:21+00:00",
-    "updated_at": "2026-12-02T02:30:25+00:00",
-    "hash": "d63c374e1adb93ff"
+    "updated_at": "2026-12-17T02:08:00+00:00",
+    "hash": "0c9b5c7485ee7321"
   },
   {
     "id": "auflo3sen",
@@ -45274,12 +45274,12 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+A",
-      "in+A",
       "zwischen+D",
+      "in+A",
+      "auf+A",
       "von+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., auf+A, in+A, zwischen+D, von+D",
+    "usage_pattern_raw": "sich+A, Akk., zwischen+D, in+A, auf+A, von+D",
     "indicative": {
       "Präsens": {
         "ich": "schalte",
@@ -45433,8 +45433,8 @@
     "rank": 2880,
     "zipf": 4.02,
     "first_seen": "2026-10-29T23:52:05+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "bc1c5aeee106cd76"
+    "updated_at": "2026-12-17T02:03:56+00:00",
+    "hash": "b24008da5e4f05ff"
   },
   {
     "id": "schieben",

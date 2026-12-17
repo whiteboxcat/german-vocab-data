@@ -2765,10 +2765,10 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+A",
-      "nach+D"
+      "nach+D",
+      "auf+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., auf+A, nach+D",
+    "usage_pattern_raw": "sich+A, Akk., nach+D, auf+A",
     "indicative": {
       "Präsens": {
         "ich": "taste ab",
@@ -2916,8 +2916,8 @@
     "rank": 13406,
     "zipf": 2.78,
     "first_seen": "2026-10-30T00:08:13+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "2d211a6834cb66da"
+    "updated_at": "2026-12-17T02:35:22+00:00",
+    "hash": "b22b625812878371"
   },
   {
     "id": "abtauchen",
@@ -23884,10 +23884,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "in+A"
+      "in+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, in+A",
+    "usage_pattern_raw": "Akk., in+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "binde ein",
@@ -24033,8 +24033,8 @@
     "rank": 8363,
     "zipf": 3.31,
     "first_seen": "2026-10-29T14:19:19+00:00",
-    "updated_at": "2026-12-08T19:39:12+00:00",
-    "hash": "591aef9c7fcdac7d"
+    "updated_at": "2026-12-16T22:44:06+00:00",
+    "hash": "21f045162c632cac"
   },
   {
     "id": "einfordern",
@@ -34215,7 +34215,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "sich+D, Akk., Dat.",
+    "usage_pattern_raw": "sich+D, Dat., Akk.",
     "indicative": {
       "Präsens": {
         "ich": "gestatte",
@@ -34355,8 +34355,8 @@
     "rank": 5315,
     "zipf": 3.65,
     "first_seen": "2026-10-30T00:21:27+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "99a4f7576cc253b3"
+    "updated_at": "2026-12-17T02:38:52+00:00",
+    "hash": "bff2710001fab043"
   },
   {
     "id": "gewa3hren",
@@ -40794,11 +40794,11 @@
       "Dat"
     ],
     "prepositions": [
-      "nach+D",
       "in+A",
+      "nach+D",
       "aus+D"
     ],
-    "usage_pattern_raw": "Akk., Dat., nach+D, in+A, aus+D",
+    "usage_pattern_raw": "Dat., Akk., in+A, nach+D, aus+D",
     "indicative": {
       "Präsens": {
         "ich": "jage",
@@ -40932,8 +40932,8 @@
     "rank": 2863,
     "zipf": 4.02,
     "first_seen": "2026-10-30T01:04:48+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "7aefea35a68c6a78"
+    "updated_at": "2026-12-17T02:32:32+00:00",
+    "hash": "7ea52ed8e7b240d4"
   },
   {
     "id": "jammern",

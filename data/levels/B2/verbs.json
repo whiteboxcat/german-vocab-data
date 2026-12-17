@@ -2788,11 +2788,11 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
+      "an+D",
       "an+A",
-      "an+D"
+      "mit+D"
     ],
-    "usage_pattern_raw": "Akk., mit+D, an+A, an+D",
+    "usage_pattern_raw": "Akk., an+D, an+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "binde an",
@@ -2938,8 +2938,8 @@
     "rank": 13415,
     "zipf": 2.78,
     "first_seen": "2026-10-29T14:19:19+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "30753a6c74171842"
+    "updated_at": "2026-12-16T22:42:45+00:00",
+    "hash": "b83bbd3e50dbbc02"
   },
   {
     "id": "anbringen",
@@ -44244,10 +44244,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "in+A"
+      "in+A",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, in+A",
+    "usage_pattern_raw": "sich+A, Akk., in+A, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "locke",
@@ -44395,8 +44395,8 @@
     "rank": 2816,
     "zipf": 4.03,
     "first_seen": "2026-10-29T13:44:34+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "2882d8e16d3d3388"
+    "updated_at": "2026-12-16T22:42:05+00:00",
+    "hash": "081ed3af76c574c2"
   },
   {
     "id": "la3uten",
@@ -55933,12 +55933,12 @@
       "Akk"
     ],
     "prepositions": [
-      "in+D",
-      "auf+A",
+      "auf+D",
       "in+A",
-      "auf+D"
+      "in+D",
+      "auf+A"
     ],
-    "usage_pattern_raw": "sich+A, Akk., in+D, auf+A, in+A, auf+D",
+    "usage_pattern_raw": "sich+A, Akk., auf+D, in+A, in+D, auf+A",
     "indicative": {
       "Präsens": {
         "ich": "spezialisiere",
@@ -56074,8 +56074,8 @@
     "rank": 11514,
     "zipf": 2.96,
     "first_seen": "2026-10-30T00:20:14+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "4410513eb58c1c8f"
+    "updated_at": "2026-12-17T02:23:32+00:00",
+    "hash": "3d0c24bdc3adf702"
   },
   {
     "id": "spritzen",
@@ -68328,7 +68328,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "sich+A, Akk., Dat.",
+    "usage_pattern_raw": "sich+A, Dat., Akk.",
     "indicative": {
       "Präsens": {
         "ich": "verweigere",
@@ -68466,8 +68466,8 @@
     "rank": 3777,
     "zipf": 3.86,
     "first_seen": "2026-10-30T00:00:50+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "fc30987ca2441e48"
+    "updated_at": "2026-12-17T02:18:39+00:00",
+    "hash": "56a7b2cc795015a5"
   },
   {
     "id": "verweilen",
