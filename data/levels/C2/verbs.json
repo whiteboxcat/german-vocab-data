@@ -83821,7 +83821,7 @@
       "Dat"
     ],
     "prepositions": [],
-    "usage_pattern_raw": "Akk., Dat.",
+    "usage_pattern_raw": "Dat., Akk.",
     "indicative": {
       "Präsens": {
         "ich": "beliebe",
@@ -83956,8 +83956,8 @@
     "rank": 5871,
     "zipf": 3.58,
     "first_seen": "2026-10-08T14:36:39+00:00",
-    "updated_at": "2026-11-23T18:10:07+00:00",
-    "hash": "b3f3167baf0b4802"
+    "updated_at": "2026-12-17T13:54:04+00:00",
+    "hash": "4f4208607d8286d9"
   },
   {
     "id": "belustigen",
@@ -121587,10 +121587,10 @@
       "Akk"
     ],
     "prepositions": [
-      "mit+D",
-      "an+D"
+      "an+D",
+      "mit+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., mit+D, an+D",
+    "usage_pattern_raw": "sich+A, Akk., an+D, mit+D",
     "indicative": {
       "Präsens": {
         "ich": "delektiere",
@@ -121711,8 +121711,8 @@
     "rank": 32189,
     "zipf": 1.2,
     "first_seen": "2026-10-20T23:01:33+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "4e8f85aa95635c88"
+    "updated_at": "2026-12-17T10:11:27+00:00",
+    "hash": "6e134e7ab39e8f8e"
   },
   {
     "id": "demarkieren",
@@ -173628,11 +173628,11 @@
       "Akk"
     ],
     "prepositions": [
-      "auf+A",
       "über+A",
+      "auf+A",
       "von+D"
     ],
-    "usage_pattern_raw": "sich+A, Akk., auf+A, über+A, von+D",
+    "usage_pattern_raw": "sich+A, Akk., über+A, auf+A, von+D",
     "indicative": {
       "Präsens": {
         "ich": "erstrecke",
@@ -173780,8 +173780,8 @@
     "rank": 7379,
     "zipf": 3.43,
     "first_seen": "2026-10-21T12:04:53+00:00",
-    "updated_at": "2026-12-07T03:24:14+00:00",
-    "hash": "32b227fb01c80875"
+    "updated_at": "2026-12-17T14:23:10+00:00",
+    "hash": "59f8ff919a1c1804"
   },
   {
     "id": "erstreiten",
@@ -304105,11 +304105,11 @@
       "Akk"
     ],
     "prepositions": [
+      "über+A",
       "nach+D",
-      "an+D",
-      "über+A"
+      "an+D"
     ],
-    "usage_pattern_raw": "sich+A, sich+D, Akk., nach+D, an+D, über+A",
+    "usage_pattern_raw": "sich+A, sich+D, Akk., über+A, nach+D, an+D",
     "indicative": {
       "Präsens": {
         "ich": "schürfe",
@@ -304247,8 +304247,8 @@
     "rank": 16132,
     "zipf": 2.57,
     "first_seen": "2026-10-20T23:10:53+00:00",
-    "updated_at": "2026-12-08T19:39:13+00:00",
-    "hash": "e1aecba8c498b007"
+    "updated_at": "2026-12-17T10:27:50+00:00",
+    "hash": "4e7c0027541881d6"
   },
   {
     "id": "schu3tteln",
