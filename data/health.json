@@ -1,7 +1,7 @@
 {
   "latest": {
-    "check_date": "2026-12-17",
-    "checked_at": "2026-12-17T15:04:53+00:00",
+    "check_date": "2026-12-18",
+    "checked_at": "2026-12-18T00:48:34+00:00",
     "status": "ok",
     "target_levels": [
       "A1",
@@ -22,11 +22,11 @@
     "local_verbs": 4845,
     "db_nouns": 32341,
     "db_verbs": 4845,
-    "data_version": 147,
+    "data_version": 148,
     "candidates_checked": 20025,
     "last_sync_result": "paused: time budget used; the next run continues",
-    "requests": 609,
-    "rate_limited": 103,
+    "requests": 595,
+    "rate_limited": 104,
     "problems": [],
     "actions": [],
     "saved_to_supabase": "saved"
@@ -2306,6 +2306,38 @@
       "last_sync_result": "paused: time budget used; the next run continues",
       "requests": 609,
       "rate_limited": 103,
+      "problems": [],
+      "actions": [],
+      "saved_to_supabase": "saved"
+    },
+    {
+      "check_date": "2026-12-18",
+      "checked_at": "2026-12-18T00:48:34+00:00",
+      "status": "ok",
+      "target_levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "source_nouns": 32515,
+      "source_verbs": 4880,
+      "downloaded_nouns": 32339,
+      "downloaded_verbs": 4843,
+      "waiting_nouns": 0,
+      "waiting_verbs": 0,
+      "unreadable": 213,
+      "local_nouns": 32341,
+      "local_verbs": 4845,
+      "db_nouns": 32341,
+      "db_verbs": 4845,
+      "data_version": 148,
+      "candidates_checked": 20025,
+      "last_sync_result": "paused: time budget used; the next run continues",
+      "requests": 595,
+      "rate_limited": 104,
       "problems": [],
       "actions": [],
       "saved_to_supabase": "saved"
