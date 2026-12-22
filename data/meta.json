@@ -1,6 +1,6 @@
 {
   "data_version": 152,
-  "last_run": "2026-12-21T15:52:20+00:00",
+  "last_run": "2026-12-22T03:40:36+00:00",
   "last_run_result": "paused: time budget used; the next run continues",
   "target_levels": [
     "A1",
@@ -18,14 +18,15 @@
   "changed_at": "2026-12-20T13:53:33+00:00",
   "last_run_stats": {
     "results": {
-      "unchanged": 502
+      "unchanged": 507,
+      "excluded": 1
     },
-    "requests": 606,
+    "requests": 612,
     "rate_limited": 104,
     "errors": 0,
-    "minutes": 299.5,
-    "waited_minutes": 152.0,
-    "seconds_per_request": 29.7,
+    "minutes": 299.6,
+    "waited_minutes": 150.0,
+    "seconds_per_request": 29.4,
     "final_delay": 20.0
   },
   "counts_by_level": {
