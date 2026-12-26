@@ -1,7 +1,7 @@
 {
   "latest": {
     "check_date": "2026-12-26",
-    "checked_at": "2026-12-26T01:39:00+00:00",
+    "checked_at": "2026-12-26T15:17:43+00:00",
     "status": "ok",
     "target_levels": [
       "A1",
@@ -25,8 +25,8 @@
     "data_version": 158,
     "candidates_checked": 20025,
     "last_sync_result": "paused: time budget used; the next run continues",
-    "requests": 598,
-    "rate_limited": 103,
+    "requests": 604,
+    "rate_limited": 101,
     "problems": [],
     "actions": [],
     "saved_to_supabase": "saved"
@@ -2568,7 +2568,7 @@
     },
     {
       "check_date": "2026-12-26",
-      "checked_at": "2026-12-26T01:39:00+00:00",
+      "checked_at": "2026-12-26T15:17:43+00:00",
       "status": "ok",
       "target_levels": [
         "A1",
@@ -2592,8 +2592,8 @@
       "data_version": 158,
       "candidates_checked": 20025,
       "last_sync_result": "paused: time budget used; the next run continues",
-      "requests": 598,
-      "rate_limited": 103,
+      "requests": 604,
+      "rate_limited": 101,
       "problems": [],
       "actions": [],
       "saved_to_supabase": "saved"
